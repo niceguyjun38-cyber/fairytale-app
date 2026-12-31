@@ -1,0 +1,689 @@
+{
+ "id": "en-palace-run",
+ "wide": true,
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.0,
+ "source": "Data: ESPN. Premier League 2026-27, matches to 30 December.",
+ "home": {
+  "name": "Crystal Palace",
+  "short": "Palace",
+  "espn": 384,
+  "color": "#1B458F"
+ },
+ "away": {
+  "name": "Bournemouth",
+  "short": "Bournemouth",
+  "espn": 349,
+  "color": "#C8102E"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "December 30",
+   "title": "The unbeaten run that was a lie",
+   "lines": [
+    {
+     "say": "On paper, Crystal Palace came into this game in good shape. Four league matches, no defeats."
+    },
+    {
+     "say": "Ninety minutes later they'd had one shot on target, and they'd lost two nil at home."
+    },
+    {
+     "say": "It looked like a good run coming to an end. The numbers say it was never that good to begin with."
+    }
+   ]
+  },
+  {
+   "type": "results",
+   "title": "Four games, no defeats",
+   "shotsAt": 2,
+   "rows": [
+    {
+     "o": "Aston Villa (a)",
+     "espn": 362,
+     "s": "3-3",
+     "a": 5,
+     "b": 22
+    },
+    {
+     "o": "Man United (h)",
+     "espn": 360,
+     "s": "2-1",
+     "a": 9,
+     "b": 25
+    },
+    {
+     "o": "Sunderland (a)",
+     "espn": 366,
+     "s": "2-2",
+     "a": 7,
+     "b": 16
+    },
+    {
+     "o": "Arsenal (h)",
+     "espn": 359,
+     "s": "1-1",
+     "a": 6,
+     "b": 9
+    }
+   ],
+   "lines": [
+    {
+     "say": "Here's the run. Three all at Aston Villa. A win over Manchester United. Two two at Sunderland. One one with Arsenal."
+    },
+    {
+     "say": "That's six points, and a point off the league leaders. For a team near the bottom of the table, it felt like a turning point."
+    },
+    {
+     "say": "Now put the shots next to the scores. Five against twenty-two at Villa. Nine against twenty-five when they beat United."
+    },
+    {
+     "say": "Palace were outshot in every single one."
+    }
+   ]
+  },
+  {
+   "type": "dots",
+   "title": "The whole run, in shots",
+   "secondAt": 1,
+   "rows": [
+    {
+     "side": "home",
+     "label": "Shots Palace took",
+     "n": 27
+    },
+    {
+     "side": "ink",
+     "label": "Shots Palace faced",
+     "n": 72
+    }
+   ],
+   "lines": [
+    {
+     "say": "Add them all up. Across those four games, Palace had twenty-seven shots."
+    },
+    {
+     "say": "They faced seventy-two. That's nearly three for every one of their own."
+    }
+   ]
+  },
+  {
+   "type": "strip",
+   "title": "Has anyone else got away with this?",
+   "total": 300,
+   "totalLabel": "four-game spells this season, across all 20 teams",
+   "values": [
+    18,
+    2,
+    14,
+    20,
+    6,
+    17,
+    0,
+    -6,
+    -9,
+    -10,
+    0,
+    -19,
+    -15,
+    -21,
+    3,
+    6,
+    16,
+    -45,
+    -13,
+    -6,
+    3,
+    -13,
+    -11,
+    13,
+    -3,
+    -19,
+    -3,
+    -30,
+    44,
+    16,
+    25,
+    27,
+    29,
+    44,
+    46,
+    -7,
+    0,
+    -20,
+    -7,
+    7,
+    5,
+    36,
+    27,
+    9,
+    19,
+    10,
+    1,
+    -6,
+    2,
+    17,
+    15,
+    32,
+    30,
+    25,
+    25,
+    0,
+    10,
+    7,
+    -23,
+    15,
+    4,
+    43,
+    23,
+    12,
+    -11
+   ],
+   "hot": "Palace, December",
+   "lines": [
+    {
+     "say": "So is that normal for a team on a good run? We checked every four-game spell, by every team in the league this season. There are three hundred of them."
+    },
+    {
+     "say": "In sixty-five of those, the team didn't lose. Each dot is one of those unbeaten spells, placed by shot difference. Most of them sit around the middle, or to the right."
+    },
+    {
+     "say": "And then there's this one, out on its own. Minus forty-five. No unbeaten spell this season has been more one-sided than the one Palace just had."
+    }
+   ]
+  },
+  {
+   "type": "finish",
+   "title": "How do you survive that?",
+   "sot": 13,
+   "goals": 8,
+   "goalsLabel": "goals Palace scored",
+   "expected": 4,
+   "expectedLabel": "goals at the league’s average rate",
+   "lines": [
+    {
+     "say": "So how do you survive four games like that? You make almost everything count. Palace had just thirteen shots on target in the whole run."
+    },
+    {
+     "say": "Eight of them went in."
+    },
+    {
+     "say": "Across the league, it takes roughly three shots on target to score one goal. At that rate, thirteen gets you about four. Palace got double."
+    }
+   ]
+  },
+  {
+   "type": "scorer",
+   "title": "And half of them came from one man",
+   "goals": [
+    {
+     "who": "Mateta",
+     "hot": 1
+    },
+    {
+     "who": "Mateta",
+     "hot": 1
+    },
+    {
+     "who": "Mateta",
+     "hot": 1
+    },
+    {
+     "who": "Mateta",
+     "hot": 1
+    },
+    {
+     "who": "Osorio"
+    },
+    {
+     "who": "Osorio"
+    },
+    {
+     "who": "Pino"
+    },
+    {
+     "who": "Disasi"
+    }
+   ],
+   "out": "Mateta missed the Bournemouth game",
+   "outSub": "Hamstring injury",
+   "source": "Data: ESPN. Injury: Crystal Palace manager, via Goal.",
+   "lines": [
+    {
+     "say": "And half of those goals came from one man. Mateta scored twice at Villa, and twice against United."
+    },
+    {
+     "say": "Then he hurt his hamstring at Sunderland, and missed the Bournemouth game. Take his four goals away, and there isn't much of a run left."
+    }
+   ]
+  },
+  {
+   "type": "leads",
+   "title": "The case for Palace",
+   "rows": [
+    {
+     "o": "Chelsea (a)",
+     "s": "1-2",
+     "lead": 49,
+     "lost": 94,
+     "goals": [
+      [
+       49,
+       1
+      ],
+      [
+       94,
+       0
+      ],
+      [
+       96,
+       0
+      ]
+     ]
+    },
+    {
+     "o": "Aston Villa (a)",
+     "s": "3-3",
+     "lead": 13,
+     "lost": 95,
+     "goals": [
+      [
+       13,
+       1
+      ],
+      [
+       35,
+       1
+      ],
+      [
+       42,
+       1
+      ],
+      [
+       79,
+       0
+      ],
+      [
+       84,
+       0
+      ],
+      [
+       95,
+       0
+      ]
+     ]
+    },
+    {
+     "o": "Sunderland (a)",
+     "s": "2-2",
+     "lead": 18,
+     "lost": 95,
+     "goals": [
+      [
+       18,
+       1
+      ],
+      [
+       48,
+       1
+      ],
+      [
+       54,
+       0
+      ],
+      [
+       95,
+       0
+      ]
+     ]
+    }
+   ],
+   "big": "7 points",
+   "small": "lost to stoppage-time goals in December",
+   "lines": [
+    {
+     "say": "Now, to be fair to Palace, you can tell this story the other way round. Just before the run started, they were winning at Chelsea going into stoppage time. They lost."
+    },
+    {
+     "say": "At Villa they were three nil up with twelve minutes to go. It finished three all."
+    },
+    {
+     "say": "At Sunderland they were ahead until stoppage time. That one got away too."
+    },
+    {
+     "say": "That's seven points gone in stoppage time. With those, they'd be thirteenth. So maybe they've just been unlucky?"
+    }
+   ]
+  },
+  {
+   "type": "ranking",
+   "title": "Goals conceded from the 76th minute on",
+   "rows": [
+    [
+     "Palace",
+     14
+    ],
+    [
+     "Coventry",
+     10
+    ],
+    [
+     "Fulham",
+     9
+    ],
+    [
+     "Man Utd",
+     8
+    ],
+    [
+     "Villa",
+     8
+    ],
+    [
+     "Chelsea",
+     8
+    ],
+    [
+     "Ipswich",
+     6
+    ],
+    [
+     "Newcastle",
+     6
+    ],
+    [
+     "Hull",
+     5
+    ],
+    [
+     "Sunderland",
+     5
+    ],
+    [
+     "Forest",
+     5
+    ],
+    [
+     "Man City",
+     5
+    ]
+   ],
+   "source": "Data: ESPN. Top 12 of 20 teams shown.",
+   "lines": [
+    {
+     "say": "I don't think so. Palace have now let in fourteen goals from the seventy-sixth minute onwards. Nobody else in the league is above ten."
+    },
+    {
+     "say": "Once or twice is bad luck. Fourteen goals in eighteen games is a pattern."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Nobody defends more than this",
+   "items": [
+    {
+     "n": "18.2",
+     "l": "shots faced per game",
+     "s": "League average: 13.8"
+    },
+    {
+     "n": "6.5",
+     "l": "on target faced per game",
+     "s": "League average: 4.5"
+    },
+    {
+     "n": "41",
+     "l": "goals conceded",
+     "s": "Most in the league"
+    }
+   ],
+   "lines": [
+    {
+     "say": "And there's a likely reason for it. Palace face more than eighteen shots a game. That's the most in the league."
+    },
+    {
+     "say": "They face the most on target, too."
+    },
+    {
+     "say": "And they've conceded the most goals. If you spend that long defending your own box, it's no surprise when the legs go late on."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "title": "Meanwhile, at Bournemouth",
+   "side": "away",
+   "left": "Bournemouth, previous five league games",
+   "right": "Opponents",
+   "rows": [
+    {
+     "l": "Goals",
+     "a": 2,
+     "b": 8
+    },
+    {
+     "l": "Shots",
+     "a": 88,
+     "b": 55
+    }
+   ],
+   "lines": [
+    {
+     "say": "Now look at who they were playing. Bournemouth hadn't won any of their last five in the league. They'd scored two and conceded eight. On results, this was the team in trouble."
+    },
+    {
+     "say": "But they'd outshot those five opponents by eighty-eight to fifty-five. They were creating plenty. They just weren't finishing."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "side": "home",
+   "text": [
+    "One team was getting results it hadn’t earned.",
+    "The other was earning results it wasn’t getting."
+   ],
+   "lines": [
+    {
+     "say": "So one team was getting results it hadn't earned."
+    },
+    {
+     "say": "The other was earning results it wasn't getting. And then they met."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "title": "Crystal Palace 0-2 Bournemouth",
+   "side": "home",
+   "rightSide": "away",
+   "left": "Palace",
+   "right": "Bournemouth",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 8,
+     "b": 20,
+     "at": 1
+    },
+    {
+     "l": "On target",
+     "a": 1,
+     "b": 6,
+     "at": 1
+    }
+   ],
+   "source": "Data: ESPN. Goals: Brooks 72, Kluivert 90+2 (pen). Manager’s comments: Sky Sports.",
+   "lines": [
+    {
+     "say": "For seventy-one minutes, it held. Then David Brooks came off the bench and scored. Justin Kluivert added a penalty in stoppage time. Two goals in the last twenty minutes."
+    },
+    {
+     "say": "Twenty shots to eight. Six on target to one. It was the same game Palace had been playing all month. This time, nothing went in at the other end."
+    },
+    {
+     "say": "Palace manager Thomas Frank felt Bournemouth should have had James Hill sent off. Maybe that changes the night. It doesn't change the month."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "side": "home",
+   "text": [
+    "19th. 13 points from 18 games.",
+    "Watch the shots they face, not the next result."
+   ],
+   "lines": [
+    {
+     "say": "So Palace end the year nineteenth, with thirteen points from eighteen games. The next good result might come soon. That's not the thing to watch."
+    },
+    {
+     "say": "Watch how many shots they face. The league average is just under fourteen. Until Palace get somewhere near that, any run they go on is going to look a lot like this one."
+    }
+   ]
+  },
+  {
+   "type": "slope",
+   "title": "The Shot Table",
+   "source": "Data: ESPN. Share of all shots in each team’s own league games, to 30 December.",
+   "rows": [
+    [
+     "Arsenal",
+     1,
+     9
+    ],
+    [
+     "Man City",
+     2,
+     3
+    ],
+    [
+     "Brighton",
+     3,
+     1
+    ],
+    [
+     "Liverpool",
+     4,
+     6
+    ],
+    [
+     "Leeds",
+     5,
+     10
+    ],
+    [
+     "Brentford",
+     6,
+     13
+    ],
+    [
+     "Chelsea",
+     7,
+     7
+    ],
+    [
+     "Aston Villa",
+     8,
+     11
+    ],
+    [
+     "Newcastle",
+     9,
+     15
+    ],
+    [
+     "Bournemouth",
+     10,
+     4
+    ],
+    [
+     "Hull",
+     11,
+     19
+    ],
+    [
+     "Spurs",
+     12,
+     8
+    ],
+    [
+     "Forest",
+     13,
+     5
+    ],
+    [
+     "Everton",
+     14,
+     12
+    ],
+    [
+     "Man United",
+     15,
+     2
+    ],
+    [
+     "Sunderland",
+     16,
+     16
+    ],
+    [
+     "Coventry",
+     17,
+     17
+    ],
+    [
+     "Fulham",
+     18,
+     14
+    ],
+    [
+     "Palace",
+     19,
+     20
+    ],
+    [
+     "Ipswich",
+     20,
+     18
+    ]
+   ],
+   "focus": [
+    [],
+    [
+     "Palace"
+    ],
+    [
+     "Hull"
+    ],
+    [
+     "Man United"
+    ],
+    [
+     "Palace",
+     "Hull",
+     "Man United"
+    ]
+   ],
+   "lines": [
+    {
+     "say": "This is something we'll keep updating. We call it the Shot Table. On the left, the league as it stands. On the right, the same twenty teams, ranked by their share of the shots in their own games."
+    },
+    {
+     "say": "Palace are nineteenth on the left, and last on the right. The results have caught up with the shots."
+    },
+    {
+     "say": "Hull are eleventh in the league, and nineteenth for shots. That's a gap worth keeping an eye on."
+    },
+    {
+     "say": "And then there's Manchester United. Fifteenth in the league. Second for shots."
+    },
+    {
+     "say": "Shots don't tell you everything, and some teams beat this table for a long time. But a gap of thirteen places needs explaining. Which team should we look at next? Tell us in the comments."
+    }
+   ]
+  }
+ ]
+}

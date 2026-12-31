@@ -16,3 +16,9 @@ python3 build.py $E                                    # out/<id>.mp4
 - 카드 꼴: cover, dots, goals, mirror, notes, timeline, verdict.
 - 기록은 확인한 것만 넣고 `source`에 출처를 적는다.
 - 음성 모델 이용 조건상 올릴 때 "AI 합성 음성"이라고 밝힌다.
+
+## 영어 가로 영상
+`"wide": true, "lang": "en"` 이고 `cards` 대신 `scenes` 를 쓰면 `wide.mjs` 틀(1920x1080)로 만든다. 명령은 같다.
+- `build.py` 가 자막 `out/<id>.srt` 도 만든다. `chapters.py` 는 설명란에 붙일 챕터를 뽑는다.
+- `table.py 날짜` 는 The Shot Table 자료를 `data/shot-table/` 에 쌓는다. 매주 한 번 돌린다.
+- `channel.mjs` 는 채널 이미지를, `channel/SETUP.md` 는 채널에 붙여 넣을 글과 무료·유료 구성을 담는다.
