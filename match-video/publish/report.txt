@@ -1,4 +1,4 @@
-2026-12-31 11:01 KST
+2026-12-31 11:57 KST
 ❌ 유튜브: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN 이 등록되지 않았습니다
 ❌ 인스타그램: META_PAGE_TOKEN 이 등록되지 않았습니다
 ❌ 페이스북: META_PAGE_TOKEN 이 등록되지 않았습니다
