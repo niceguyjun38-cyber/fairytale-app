@@ -1,0 +1,39 @@
+# match-video/publish/go.json 이 바뀔 때만 실행된다. 방법은 match-video/publish/README.md
+name: Outshot publish
+on:
+  push:
+    paths: [match-video/publish/go.json]
+permissions:
+  contents: write
+concurrency:
+  group: outshot-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Publish
+        working-directory: match-video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: GIT_SHA=$(git rev-parse HEAD) python3 publish/publish.py go
+      - name: Save results
+        if: always()
+        working-directory: match-video/publish
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p done && touch report.txt && git add done report.txt
+          git diff --cached --quiet && exit 0
+          git commit -qm "Record Outshot publish results"
+          for i in 1 2 3; do git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && exit 0; sleep 5; done
+          exit 1

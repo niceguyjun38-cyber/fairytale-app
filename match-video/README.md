@@ -28,3 +28,6 @@ python3 build.py $E                                    # out/<id>.mp4
 ## 인스타그램·페이스북
 `episodes/social-*.json` 하나로 캐러셀(1080x1350, `out/<id>-carousel/`)과 짧은 세로 영상(1080x1920)을 함께 만든다.
 `node social.mjs $E` → `python3 voice.py $E` → `python3 build.py $E`. 번역집은 `node script-social.mjs 결과.pdf episodes/social-*.json`.
+
+## 올리기
+유튜브, 인스타그램, 페이스북에 한 번에 올리는 프로그램은 `publish/README.md`에 있다.

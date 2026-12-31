@@ -1,0 +1,237 @@
+{
+ "id": "2027-01-01",
+ "sources": {
+  "full.mp4": "out/en-2027-01-01.mp4",
+  "full.srt": "out/en-2027-01-01.srt",
+  "full.png": "channel/thumb-2027-01-01.png",
+  "millwall-1.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_1.jpg",
+  "millwall-2.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_2.jpg",
+  "millwall-3.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_3.jpg",
+  "millwall-4.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_4.jpg",
+  "millwall-5.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_5.jpg",
+  "millwall-6.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_6.jpg",
+  "millwall-7.jpg": "out/sns/밀월_울버햄튼/밀월_울버햄튼_7.jpg",
+  "millwall.mp4": "out/social-2027-01-01-1.mp4",
+  "millwall.srt": "out/social-2027-01-01-1.srt",
+  "wrexham-1.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_1.jpg",
+  "wrexham-2.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_2.jpg",
+  "wrexham-3.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_3.jpg",
+  "wrexham-4.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_4.jpg",
+  "wrexham-5.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_5.jpg",
+  "wrexham-6.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_6.jpg",
+  "wrexham-7.jpg": "out/sns/렉섬_볼턴/렉섬_볼턴_7.jpg",
+  "wrexham.mp4": "out/social-2027-01-01-2.mp4",
+  "wrexham.srt": "out/social-2027-01-01-2.srt",
+  "leeds-1.jpg": "out/sns/리즈_에버턴/리즈_에버턴_1.jpg",
+  "leeds-2.jpg": "out/sns/리즈_에버턴/리즈_에버턴_2.jpg",
+  "leeds-3.jpg": "out/sns/리즈_에버턴/리즈_에버턴_3.jpg",
+  "leeds-4.jpg": "out/sns/리즈_에버턴/리즈_에버턴_4.jpg",
+  "leeds-5.jpg": "out/sns/리즈_에버턴/리즈_에버턴_5.jpg",
+  "leeds-6.jpg": "out/sns/리즈_에버턴/리즈_에버턴_6.jpg",
+  "leeds-7.jpg": "out/sns/리즈_에버턴/리즈_에버턴_7.jpg",
+  "leeds.mp4": "out/social-2027-01-01-3.mp4",
+  "leeds.srt": "out/social-2027-01-01-3.srt"
+ },
+ "posts": [
+  {
+   "key": "full",
+   "name": "전체 영상",
+   "before": "2027-01-01T21:30:00+09:00",
+   "ko": "새해 첫날 세 경기의 전체 분석 영상입니다. 순위표는 절반만 말해 주기 때문에 여섯 팀의 올 시즌 리그 경기를 모두 살펴보고 예상 스코어를 냈다는 소개입니다.",
+   "youtube": {
+    "title": "Millwall v Wolves, Wrexham v Bolton, Leeds v Everton: Who Wins on New Year's Day?",
+    "description": "Three New Year's Day games, and in each one the table only tells you half the story. We went through every league game these six teams have played this season. Here's what stood out, and our predicted scores.\n\n0:00 Intro\n0:24 Millwall v Wolves\n2:24 Wrexham v Bolton\n4:11 Leeds v Everton\n5:46 Our three calls\n\nKick-off times (GMT): Millwall v Wolves 12:30, Wrexham v Bolton 15:00, Leeds v Everton 20:00.\n\nData: ESPN, league games to 30 December 2026. Team news: Sports Mole, Sports Illustrated, LUFC News, Goal. Correct on 31 December, before line-ups.\nNarration uses an AI-generated voice. Outshot FC is not affiliated with any club or league.\n\n#Championship #PremierLeague #LUFC",
+    "tags": [
+     "millwall v wolves",
+     "wrexham v bolton",
+     "leeds v everton",
+     "championship preview",
+     "premier league preview",
+     "wrexham",
+     "wolves",
+     "leeds united",
+     "everton",
+     "football analysis"
+    ],
+    "video": "full.mp4",
+    "thumb": "full.png",
+    "srt": "full.srt",
+    "playlist": "Match Previews"
+   },
+   "facebook": {
+    "kind": "video",
+    "title": "Millwall v Wolves, Wrexham v Bolton, Leeds v Everton: Who Wins on New Year's Day?",
+    "video": "full.mp4",
+    "text": "Three New Year's Day games, and in each one the table only tells you half the story. We went through every league game these six teams have played this season.\n\nMillwall v Wolves, 12:30 GMT\nWrexham v Bolton, 15:00 GMT\nLeeds v Everton, 20:00 GMT\n\nWhat are your three scores?\n\nNarration in the video is AI-generated. Data: ESPN.\n\n#Championship #PremierLeague"
+   }
+  },
+  {
+   "key": "millwall-short",
+   "name": "밀월 v 울버햄튼 짧은 영상",
+   "before": "2027-01-01T21:30:00+09:00",
+   "ko": "울버햄튼은 최근 4경기에서 슈팅 78개를 때렸지만 한 번도 못 이겼고, 이제 최다 득점자까지 정지입니다. 그래도 울버햄튼이 근소하게 이긴다고 봅니다. 여러분의 스코어는?",
+   "youtube": {
+    "short": true,
+    "title": "Wolves have 78 shots in four games and no wins. Can Millwall take advantage? #Shorts",
+    "description": "Wolves have had 78 shots in their last four games. They haven't won any of them, and now their top scorer is suspended.\n\nWe still think they edge it at The Den. What's your score?\n\nThe full breakdown of all three New Year's Day games is on this channel.\nNarration in the video is AI-generated. Data: ESPN.\n\n#Millwall #Wolves #WWFC #Championship #EFL",
+    "tags": [],
+    "video": "millwall.mp4",
+    "srt": "millwall.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Wolves have had 78 shots in their last four games. They haven't won any of them, and now their top scorer is suspended.\n\nWe still think they edge it at The Den. What's your score?\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN.\n\n#Millwall #Wolves #WWFC #Championship #EFL",
+    "video": "millwall.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Wolves have had 78 shots in their last four games. They haven't won any of them, and now their top scorer is suspended.\n\nWe still think they edge it at The Den. What's your score?\n\nFull breakdown of all three New Year's Day games: {youtube}\nNarration in the video is AI-generated. Data: ESPN.\n\n#Millwall #Wolves #WWFC #Championship #EFL",
+    "video": "millwall.mp4"
+   }
+  },
+  {
+   "key": "millwall-cards",
+   "name": "밀월 v 울버햄튼 캐러셀",
+   "before": "2027-01-01T21:30:00+09:00",
+   "ko": "울버햄튼은 최근 4경기에서 슈팅 78개를 때렸지만 한 번도 못 이겼고, 이제 최다 득점자까지 정지입니다. 그래도 울버햄튼이 근소하게 이긴다고 봅니다. 여러분의 스코어는?",
+   "instagram": {
+    "kind": "carousel",
+    "text": "Wolves have had 78 shots in their last four games. They haven't won any of them, and now their top scorer is suspended.\n\nWe still think they edge it at The Den. What's your score?\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nData: ESPN.\n\n#Millwall #Wolves #WWFC #Championship #EFL",
+    "images": [
+     "millwall-1.jpg",
+     "millwall-2.jpg",
+     "millwall-3.jpg",
+     "millwall-4.jpg",
+     "millwall-5.jpg",
+     "millwall-6.jpg",
+     "millwall-7.jpg"
+    ]
+   },
+   "facebook": {
+    "kind": "photos",
+    "text": "Wolves have had 78 shots in their last four games. They haven't won any of them, and now their top scorer is suspended.\n\nWe still think they edge it at The Den. What's your score?\n\nFull breakdown of all three New Year's Day games: {youtube}\nData: ESPN.\n\n#Millwall #Wolves #WWFC #Championship #EFL",
+    "images": [
+     "millwall-1.jpg",
+     "millwall-2.jpg",
+     "millwall-3.jpg",
+     "millwall-4.jpg",
+     "millwall-5.jpg",
+     "millwall-6.jpg",
+     "millwall-7.jpg"
+    ]
+   }
+  },
+  {
+   "key": "wrexham-short",
+   "name": "렉섬 v 볼턴 짧은 영상",
+   "before": "2027-01-02T00:00:00+09:00",
+   "ko": "3주 전 볼턴은 슈팅 5개로 렉섬을 이겼습니다. 이번엔 렉섬 홈이고 두 팀 다 공격수가 빠졌습니다. 렉섬은 올 시즌 먼저 실점하면 한 번도 못 이겼습니다. 누가 먼저 넣을까요?",
+   "youtube": {
+    "short": true,
+    "title": "Wrexham v Bolton: who scores first could decide it #Shorts",
+    "description": "Three weeks ago Bolton beat Wrexham with five shots. Now they meet again at the Racecourse, and both sides are missing forwards.\n\nWrexham haven't won a game this season after conceding first. So who scores first?\n\nThe full breakdown of all three New Year's Day games is on this channel.\nNarration in the video is AI-generated. Data: ESPN. Team news: Sports Mole, SI.\n\n#Wrexham #WrexhamAFC #BWFC #Championship #EFL",
+    "tags": [],
+    "video": "wrexham.mp4",
+    "srt": "wrexham.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Three weeks ago Bolton beat Wrexham with five shots. Now they meet again at the Racecourse, and both sides are missing forwards.\n\nWrexham haven't won a game this season after conceding first. So who scores first?\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN. Team news: Sports Mole, SI.\n\n#Wrexham #WrexhamAFC #BWFC #Championship #EFL",
+    "video": "wrexham.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Three weeks ago Bolton beat Wrexham with five shots. Now they meet again at the Racecourse, and both sides are missing forwards.\n\nWrexham haven't won a game this season after conceding first. So who scores first?\n\nFull breakdown of all three New Year's Day games: {youtube}\nNarration in the video is AI-generated. Data: ESPN. Team news: Sports Mole, SI.\n\n#Wrexham #WrexhamAFC #BWFC #Championship #EFL",
+    "video": "wrexham.mp4"
+   }
+  },
+  {
+   "key": "wrexham-cards",
+   "name": "렉섬 v 볼턴 캐러셀",
+   "before": "2027-01-02T00:00:00+09:00",
+   "ko": "3주 전 볼턴은 슈팅 5개로 렉섬을 이겼습니다. 이번엔 렉섬 홈이고 두 팀 다 공격수가 빠졌습니다. 렉섬은 올 시즌 먼저 실점하면 한 번도 못 이겼습니다. 누가 먼저 넣을까요?",
+   "instagram": {
+    "kind": "carousel",
+    "text": "Three weeks ago Bolton beat Wrexham with five shots. Now they meet again at the Racecourse, and both sides are missing forwards.\n\nWrexham haven't won a game this season after conceding first. So who scores first?\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nData: ESPN. Team news: Sports Mole, SI.\n\n#Wrexham #WrexhamAFC #BWFC #Championship #EFL",
+    "images": [
+     "wrexham-1.jpg",
+     "wrexham-2.jpg",
+     "wrexham-3.jpg",
+     "wrexham-4.jpg",
+     "wrexham-5.jpg",
+     "wrexham-6.jpg",
+     "wrexham-7.jpg"
+    ]
+   },
+   "facebook": {
+    "kind": "photos",
+    "text": "Three weeks ago Bolton beat Wrexham with five shots. Now they meet again at the Racecourse, and both sides are missing forwards.\n\nWrexham haven't won a game this season after conceding first. So who scores first?\n\nFull breakdown of all three New Year's Day games: {youtube}\nData: ESPN. Team news: Sports Mole, SI.\n\n#Wrexham #WrexhamAFC #BWFC #Championship #EFL",
+    "images": [
+     "wrexham-1.jpg",
+     "wrexham-2.jpg",
+     "wrexham-3.jpg",
+     "wrexham-4.jpg",
+     "wrexham-5.jpg",
+     "wrexham-6.jpg",
+     "wrexham-7.jpg"
+    ]
+   }
+  },
+  {
+   "key": "leeds-short",
+   "name": "리즈 v 에버턴 짧은 영상",
+   "before": "2027-01-02T05:00:00+09:00",
+   "ko": "리즈는 홈 무패, 에버턴은 8경기째 승리가 없고 원정 득점은 시즌 내내 7골입니다. 리즈로 봤지만 조금 불안한 숫자가 하나 있습니다.",
+   "youtube": {
+    "short": true,
+    "title": "Leeds are unbeaten at home. Everton haven't won in eight. #Shorts",
+    "description": "Leeds are unbeaten at Elland Road. Everton haven't won in eight, and they've scored seven away goals all season.\n\nWe've gone for Leeds, but there's one number that makes us a bit nervous.\n\nThe full breakdown of all three New Year's Day games is on this channel.\nNarration in the video is AI-generated. Data: ESPN.\n\n#LUFC #LeedsUnited #Everton #EFC #PremierLeague",
+    "tags": [],
+    "video": "leeds.mp4",
+    "srt": "leeds.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Leeds are unbeaten at Elland Road. Everton haven't won in eight, and they've scored seven away goals all season.\n\nWe've gone for Leeds, but there's one number that makes us a bit nervous.\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN.\n\n#LUFC #LeedsUnited #Everton #EFC #PremierLeague",
+    "video": "leeds.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Leeds are unbeaten at Elland Road. Everton haven't won in eight, and they've scored seven away goals all season.\n\nWe've gone for Leeds, but there's one number that makes us a bit nervous.\n\nFull breakdown of all three New Year's Day games: {youtube}\nNarration in the video is AI-generated. Data: ESPN.\n\n#LUFC #LeedsUnited #Everton #EFC #PremierLeague",
+    "video": "leeds.mp4"
+   }
+  },
+  {
+   "key": "leeds-cards",
+   "name": "리즈 v 에버턴 캐러셀",
+   "before": "2027-01-02T05:00:00+09:00",
+   "ko": "리즈는 홈 무패, 에버턴은 8경기째 승리가 없고 원정 득점은 시즌 내내 7골입니다. 리즈로 봤지만 조금 불안한 숫자가 하나 있습니다. (5번째 장에 있습니다)",
+   "instagram": {
+    "kind": "carousel",
+    "text": "Leeds are unbeaten at Elland Road. Everton haven't won in eight, and they've scored seven away goals all season.\n\nWe've gone for Leeds, but there's one number that makes us a bit nervous. It's on slide 5.\n\nFull breakdown of all three New Year's Day games on YouTube, link in bio.\nData: ESPN.\n\n#LUFC #LeedsUnited #Everton #EFC #PremierLeague",
+    "images": [
+     "leeds-1.jpg",
+     "leeds-2.jpg",
+     "leeds-3.jpg",
+     "leeds-4.jpg",
+     "leeds-5.jpg",
+     "leeds-6.jpg",
+     "leeds-7.jpg"
+    ]
+   },
+   "facebook": {
+    "kind": "photos",
+    "text": "Leeds are unbeaten at Elland Road. Everton haven't won in eight, and they've scored seven away goals all season.\n\nWe've gone for Leeds, but there's one number that makes us a bit nervous. It's on slide 5.\n\nFull breakdown of all three New Year's Day games: {youtube}\nData: ESPN.\n\n#LUFC #LeedsUnited #Everton #EFC #PremierLeague",
+    "images": [
+     "leeds-1.jpg",
+     "leeds-2.jpg",
+     "leeds-3.jpg",
+     "leeds-4.jpg",
+     "leeds-5.jpg",
+     "leeds-6.jpg",
+     "leeds-7.jpg"
+    ]
+   }
+  }
+ ]
+}
