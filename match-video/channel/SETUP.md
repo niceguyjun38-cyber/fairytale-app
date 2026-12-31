@@ -17,7 +17,7 @@ Outshot FC
 ```
 Results tell you who won. They don't always tell you who played well.
 
-Outshot FC looks at the Premier League behind the scorelines. We take one team or one match, go through the numbers, and explain what's really going on in plain English.
+Outshot FC looks at English football behind the scorelines, from the Premier League to the Championship. We take one team or one match, go through the numbers, and explain what's really going on in plain English.
 
 What you'll find here:
 • Team stories: why a good run might not last, and why a bad one might be about to turn
@@ -26,7 +26,7 @@ What you'll find here:
 
 Which team should we look at next? Tell us in the comments.
 
-Match data: ESPN. Narration uses an AI-generated voice. Outshot FC is independent and is not affiliated with any club or the Premier League.
+Match data: ESPN. Narration uses an AI-generated voice. Outshot FC is independent and is not affiliated with any club or league.
 ```
 **이미지**: `profile.png` (프로필), `banner.png` (배너)
 

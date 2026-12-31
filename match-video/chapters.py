@@ -7,4 +7,4 @@ for c in srt:
 last = -99
 for s in ep["scenes"]:
     f = re.match(r"[^.?!]+[.?!]+", s["lines"][0]["say"])[0].strip(); h, m, x = map(int, cue[f].split(":")); t = m * 60 + x
-    if s["type"] != "quote" and t - last >= 10: print(f"{m}:{x:02d} {'Intro' if s['type'] == 'cover' else s['title']}"); last = t
+    if s["type"] != "quote" and (not ep.get("matches") or s["type"] in ("fixtures", "match", "calls")) and t - last >= 10: print(f"{m}:{x:02d} {'Intro' if s['type'] in ('cover', 'fixtures') else s['title'] if s['type'] != 'match' else ' v '.join(ep['matches'][s['m']][k]['short'] for k in ('home', 'away'))}"); last = t

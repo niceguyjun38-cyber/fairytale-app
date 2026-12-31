@@ -22,3 +22,5 @@ python3 build.py $E                                    # out/<id>.mp4
 - `build.py` 가 자막 `out/<id>.srt` 도 만든다. `chapters.py` 는 설명란에 붙일 챕터를 뽑는다.
 - `table.py 날짜` 는 The Shot Table 자료를 `data/shot-table/` 에 쌓는다. 매주 한 번 돌린다.
 - `channel.mjs` 는 채널 이미지를, `channel/SETUP.md` 는 채널에 붙여 넣을 글과 무료·유료 구성을 담는다.
+- 여러 경기를 한 편에 묶을 때는 `matches` 에 경기를 넣고 장마다 `m`(경기 순서)을 적는다. 첫 장은 `fixtures`, 경기 시작은 `match`, 예상은 `call`.
+- 대본 줄마다 `ko`(한글 번역)를 함께 적는다. `node script.mjs $E` 가 화면 그림과 번호가 붙은 대본집 PDF를 만든다.

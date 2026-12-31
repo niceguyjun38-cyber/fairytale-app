@@ -1,0 +1,720 @@
+{
+ "id": "en-2027-01-01",
+ "wide": true,
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.0,
+ "source": "Data: ESPN, league games to 30 December.",
+ "matches": [
+  {
+   "league": "Championship",
+   "time": "12:30",
+   "ground": "The Den, London",
+   "home": {
+    "name": "Millwall",
+    "short": "Millwall",
+    "espn": 391,
+    "color": "#0B1F5B"
+   },
+   "away": {
+    "name": "Wolverhampton Wanderers",
+    "short": "Wolves",
+    "espn": 380,
+    "color": "#FDB913",
+    "text": "#14181b",
+    "on": "#14181b"
+   }
+  },
+  {
+   "league": "Championship",
+   "time": "15:00",
+   "ground": "Racecourse Ground, Wrexham",
+   "home": {
+    "name": "Wrexham",
+    "short": "Wrexham",
+    "espn": 352,
+    "color": "#C8142F"
+   },
+   "away": {
+    "name": "Bolton Wanderers",
+    "short": "Bolton",
+    "espn": 358,
+    "color": "#1B2F66"
+   }
+  },
+  {
+   "league": "Premier League",
+   "time": "20:00",
+   "ground": "Elland Road, Leeds",
+   "home": {
+    "name": "Leeds United",
+    "short": "Leeds",
+    "espn": 357,
+    "color": "#FFCD00",
+    "text": "#14181b",
+    "on": "#14181b"
+   },
+   "away": {
+    "name": "Everton",
+    "short": "Everton",
+    "espn": 368,
+    "color": "#003399"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fixtures",
+   "date": "January 1",
+   "title": "Three games the table\nonly half explains",
+   "lines": [
+    {
+     "say": "New Year's Day. Three games, and in every one of them the table only tells you half the story.",
+     "ko": "새해 첫날입니다. 세 경기가 열리는데, 셋 다 순위표만 봐서는 절반밖에 알 수 없습니다."
+    },
+    {
+     "say": "Millwall against Wolves at half past twelve. Wrexham against Bolton at three. And Leeds against Everton at eight.",
+     "ko": "12시 30분 밀월 대 울버햄튼, 3시 렉섬 대 볼턴, 그리고 8시 리즈 대 에버턴입니다. (영국 시간)"
+    },
+    {
+     "say": "We went through every league game these six teams have played this season. Here's what stood out, and who we think wins.",
+     "ko": "이 여섯 팀이 올 시즌 치른 리그 경기를 전부 살펴봤습니다. 눈에 띈 점과, 저희가 보는 승자를 말씀드리겠습니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 0,
+   "homePos": "16th",
+   "awayPos": "3rd",
+   "lines": [
+    {
+     "say": "We start at The Den. Millwall are sixteenth in the Championship. Wolves are third, and they only dropped out of the top two on Tuesday night.",
+     "ko": "먼저 밀월 홈구장 더 덴입니다. 밀월은 챔피언십 16위입니다. 울버햄튼은 3위인데, 화요일 밤에 막 2위 밖으로 밀려났습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 0,
+   "title": "Wolves, last four games",
+   "side": "away",
+   "left": "Wolves",
+   "right": "Opponents",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 78,
+     "b": 39,
+     "at": 0
+    },
+    {
+     "l": "Goals",
+     "a": 4,
+     "b": 6,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Nobody in this division dominates games like Wolves do. In their last four they've had seventy-eight shots, and faced thirty-nine.",
+     "ko": "이 리그에서 울버햄튼만큼 경기를 지배하는 팀은 없습니다. 최근 4경기에서 슈팅 78개를 때리고 39개만 내줬습니다."
+    },
+    {
+     "say": "And they haven't won one of them. Four goals scored, six conceded. At Norwich they had an extra man for the whole second half, and still lost three one.",
+     "ko": "그런데 한 경기도 이기지 못했습니다. 4골을 넣고 6골을 내줬습니다. 노리치 원정에서는 후반 내내 한 명이 더 많았는데도 3-1로 졌습니다."
+    }
+   ]
+  },
+  {
+   "type": "squad",
+   "m": 0,
+   "title": "Now take out their top scorer",
+   "side": "away",
+   "cols": 20,
+   "total": 40,
+   "n": 9,
+   "label": "of Wolves’ 40 league goals\ncame from Adam Armstrong",
+   "source": "Data: ESPN. Suspension and injuries: Sports Mole.",
+   "lines": [
+    {
+     "say": "It gets harder on Friday, because Adam Armstrong is suspended. He was sent off at Watford. He's their top scorer, with nine of their forty goals.",
+     "ko": "금요일은 더 어렵습니다. 애덤 암스트롱이 출전 정지이기 때문입니다. 왓퍼드전에서 퇴장당했습니다. 팀 내 최다 득점자로, 팀의 40골 중 9골을 넣었습니다."
+    },
+    {
+     "say": "Raúl Jiménez is injured as well. So Sean Neave, on loan from Newcastle, could get a rare start up front.",
+     "ko": "라울 히메네스도 부상입니다. 그래서 뉴캐슬에서 임대 온 숀 니브가 모처럼 선발로 나설 수 있습니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 0,
+   "title": "Millwall’s way in",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "11",
+     "l": "goals from the 76th minute on",
+     "s": "Second most in the division"
+    },
+    {
+     "n": "5",
+     "l": "goals by Jake Cooper",
+     "s": "A centre-back, and joint top scorer"
+    }
+   ],
+   "lines": [
+    {
+     "say": "So there's a chance here for Millwall, and it's most likely to come late. Eleven of their thirty-five goals have come from the seventy-sixth minute on. Only West Ham have more.",
+     "ko": "그래서 밀월에게도 기회가 있고, 그 기회는 막판에 올 가능성이 큽니다. 35골 중 11골이 76분 이후에 나왔습니다. 이보다 많은 팀은 웨스트햄뿐입니다."
+    },
+    {
+     "say": "On Tuesday they were two one down to Portsmouth with ten minutes left, and won four two. Jake Cooper got two of them. He's a centre-back, and he's their joint top scorer.",
+     "ko": "화요일 포츠머스전에서는 10분을 남기고 2-1로 지고 있다가 4-2로 이겼습니다. 제이크 쿠퍼가 두 골을 넣었습니다. 중앙 수비수인데 팀 내 공동 최다 득점자입니다."
+    }
+   ]
+  },
+  {
+   "type": "dots",
+   "m": 0,
+   "title": "But look who they score against",
+   "secondAt": 1,
+   "source": "Data: ESPN, league games to 30 December. Halves by current table.",
+   "rows": [
+    {
+     "side": "home",
+     "label": "Goals v bottom-half teams, 12 games",
+     "n": 23
+    },
+    {
+     "side": "home",
+     "label": "Goals v top-half teams, 12 games",
+     "n": 7
+    }
+   ],
+   "lines": [
+    {
+     "say": "The trouble is who they've scored against. In twelve games against the bottom half of the table, Millwall have twenty-three goals.",
+     "ko": "문제는 누구를 상대로 넣었느냐입니다. 하위권 절반 팀들과 치른 12경기에서는 23골을 넣었습니다."
+    },
+    {
+     "say": "In twelve games against the top half, they have seven. And they could be short at left-back too, after Alfie Doughty and Jordi Osei-Tutu both went off hurt on Tuesday.",
+     "ko": "상위권 절반 팀들과 치른 12경기에서는 7골입니다. 게다가 왼쪽 수비도 비어 있을 수 있습니다. 알피 도티와 조르디 오세이투투가 화요일에 둘 다 다쳐서 나갔습니다."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 0,
+   "title": "Millwall v Wolves: our call",
+   "chances": [
+    30,
+    25,
+    45
+   ],
+   "score": "0-1",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away. Team news not included.",
+   "lines": [
+    {
+     "say": "On the season's records alone, Wolves win this about forty-five times in a hundred. Millwall win it thirty. Losing Armstrong brings that closer.",
+     "ko": "올 시즌 기록만 놓고 보면 100번 중 45번쯤 울버햄튼이 이깁니다. 밀월은 30번입니다. 암스트롱이 빠지면서 그 차이는 줄어듭니다."
+    },
+    {
+     "say": "We're still going with Wolves, one nil. They give up fewer shots than anyone in the division, and Millwall don't score much against good teams. If it's level going into the last fifteen minutes, though, that's Millwall's part of the game.",
+     "ko": "그래도 저희는 울버햄튼의 1-0 승리로 봅니다. 리그에서 슈팅을 가장 적게 내주는 팀이고, 밀월은 강팀 상대로 득점이 적습니다. 다만 동점으로 마지막 15분에 들어가면, 그때부터는 밀월의 시간입니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 1,
+   "homePos": "11th",
+   "awayPos": "13th",
+   "lines": [
+    {
+     "say": "Next, the Racecourse. Wrexham are eleventh and Bolton are thirteenth, with two points between them. And they played each other three weeks ago.",
+     "ko": "다음은 렉섬 홈구장 레이스코스입니다. 렉섬은 11위, 볼턴은 13위이고 승점 차는 2점입니다. 그리고 두 팀은 3주 전에 이미 맞붙었습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 1,
+   "title": "Bolton 1-0 Wrexham, 11 December",
+   "side": "home",
+   "rightSide": "away",
+   "left": "Wrexham",
+   "right": "Bolton",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 13,
+     "b": 5,
+     "at": 0
+    },
+    {
+     "l": "On target",
+     "a": 3,
+     "b": 3,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Bolton won that one, one nil, with just five shots in the whole game. Wrexham had thirteen.",
+     "ko": "그 경기는 볼턴이 1-0으로 이겼는데, 경기 내내 슈팅이 5개뿐이었습니다. 렉섬은 13개였습니다."
+    },
+    {
+     "say": "It sounds like bad luck for Wrexham. But they had three shots on target, and so did Bolton. They had more of the ball and didn't do enough with it.",
+     "ko": "렉섬이 운이 없었던 것처럼 들립니다. 하지만 유효슈팅은 렉섬도 3개, 볼턴도 3개였습니다. 공은 더 오래 가졌지만 제대로 살리지 못한 겁니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 1,
+   "title": "Goals in an average game",
+   "side": "home",
+   "rightSide": "away",
+   "left": "Wrexham’s games",
+   "right": "Bolton’s games",
+   "source": "Data: ESPN, league games to 30 December. Both teams’ goals counted.",
+   "rows": [
+    {
+     "l": "Goals per game",
+     "a": 2.25,
+     "b": 3.42
+    }
+   ],
+   "lines": [
+    {
+     "say": "These two usually play very different games. Wrexham's average two and a quarter goals, the fewest in the division. Bolton's average almost three and a half, the second most.",
+     "ko": "두 팀은 평소 전혀 다른 경기를 합니다. 렉섬 경기는 평균 2.25골로 리그에서 가장 적습니다. 볼턴 경기는 평균 3.5골 가까이로 두 번째로 많습니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 1,
+   "title": "Why the first goal matters",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "9/13",
+     "l": "games won after scoring first",
+     "s": "Wrexham this season"
+    },
+    {
+     "n": "0/10",
+     "l": "games won after conceding first",
+     "s": "Four draws, six defeats"
+    }
+   ],
+   "lines": [
+    {
+     "say": "So the first goal should tell you which kind of game you're getting. When Wrexham score first, they've won nine out of thirteen.",
+     "ko": "그래서 첫 골이 어떤 경기가 될지를 알려줄 겁니다. 렉섬은 먼저 넣은 13경기 중 9경기를 이겼습니다."
+    },
+    {
+     "say": "When they concede first, they've played ten and won none.",
+     "ko": "먼저 내준 10경기에서는 한 번도 이기지 못했습니다."
+    }
+   ]
+  },
+  {
+   "type": "bins",
+   "m": 1,
+   "title": "When Bolton concede",
+   "side": "away",
+   "hotFrom": 4,
+   "rows": [
+    [
+     "1-15",
+     8
+    ],
+    [
+     "16-30",
+     3
+    ],
+    [
+     "31-45",
+     7
+    ],
+    [
+     "46-60",
+     5
+    ],
+    [
+     "61-75",
+     9
+    ],
+    [
+     "76-90+",
+     12
+    ]
+   ],
+   "source": "Data: ESPN, league games to 30 December. Goals conceded by minute, stoppage time included.",
+   "lines": [
+    {
+     "say": "And if it's close, watch the last half hour. Bolton have let in forty-four goals this season, and twenty-one of them came after the hour.",
+     "ko": "접전이라면 마지막 30분을 보세요. 볼턴은 올 시즌 44골을 내줬는데, 그중 21골이 60분 이후에 나왔습니다."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "m": 1,
+   "title": "Both are missing forwards",
+   "source": "Team news: Sports Mole, Sports Illustrated. Correct on 31 December.",
+   "cols": [
+    {
+     "side": "home",
+     "list": [
+      [
+       "Nathan Broadhead",
+       "Suspended for three games"
+      ],
+      [
+       "Windass, O’Hare, Smith",
+       "Injured"
+      ],
+      [
+       "Max Cleworth",
+       "Doubtful"
+      ]
+     ]
+    },
+    {
+     "side": "away",
+     "at": 1,
+     "list": [
+      [
+       "Ryan Hardie",
+       "On loan from Wrexham, can’t play"
+      ],
+      [
+       "John McAtee, Akin Famewo",
+       "Injured"
+      ],
+      [
+       "Sam Dalby",
+       "Back, and started on Tuesday"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "Both sides are short up front. Wrexham's Nathan Broadhead is banned for three games after his red card on Tuesday, and Josh Windass, Callum O'Hare and Sam Smith are injured.",
+     "ko": "두 팀 다 공격진이 부족합니다. 렉섬의 네이선 브로드헤드는 화요일 퇴장으로 3경기 정지이고, 조시 윈다스, 캘럼 오헤어, 샘 스미스는 부상입니다."
+    },
+    {
+     "say": "Bolton can't use Ryan Hardie, because he's on loan from Wrexham. But Sam Dalby is back. He's their top scorer with seven, and he missed the last meeting.",
+     "ko": "볼턴은 라이언 하디를 쓸 수 없습니다. 렉섬에서 임대 온 선수이기 때문입니다. 하지만 샘 돌비가 돌아왔습니다. 7골로 팀 내 최다 득점자인데, 지난 맞대결에는 빠졌습니다."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 1,
+   "title": "Wrexham v Bolton: our call",
+   "chances": [
+    43,
+    26,
+    31
+   ],
+   "score": "2-1",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away. Team news not included.",
+   "lines": [
+    {
+     "say": "The records lean towards Wrexham, forty-three to thirty-one. With so many forwards out, we'd call it closer than that.",
+     "ko": "기록은 43 대 31로 렉섬 쪽에 기웁니다. 공격수가 여럿 빠진 걸 생각하면 실제로는 그보다 더 팽팽하다고 봅니다."
+    },
+    {
+     "say": "We'll say two one Wrexham. They've conceded eleven in twelve at home, and Bolton tend to let goals in late. This is the one we're least sure about. If Bolton score first, we're probably wrong.",
+     "ko": "저희는 렉섬의 2-1 승리로 봅니다. 렉섬은 홈 12경기에서 11골만 내줬고, 볼턴은 막판에 실점하는 경향이 있습니다. 세 경기 중 가장 자신이 없는 경기입니다. 볼턴이 먼저 넣으면 저희 예상은 아마 틀릴 겁니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 2,
+   "homePos": "5th",
+   "awayPos": "14th",
+   "lines": [
+    {
+     "say": "And then the late game. Leeds are fifth in the Premier League. Everton are fourteenth.",
+     "ko": "그리고 마지막 경기입니다. 리즈는 프리미어리그 5위, 에버턴은 14위입니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 2,
+   "title": "Leeds at Elland Road",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "8",
+     "l": "home games",
+     "s": "Five wins, three draws"
+    },
+    {
+     "n": "15",
+     "l": "goals scored",
+     "s": "Almost two a game"
+    },
+    {
+     "n": "4",
+     "l": "goals conceded",
+     "s": "One every two games"
+    }
+   ],
+   "lines": [
+    {
+     "say": "Leeds haven't lost at home all season. Eight games, five wins, three draws.",
+     "ko": "리즈는 올 시즌 홈에서 한 번도 지지 않았습니다. 8경기에서 5승 3무입니다."
+    },
+    {
+     "say": "They've scored fifteen at Elland Road.",
+     "ko": "홈구장 엘런드 로드에서 15골을 넣었습니다."
+    },
+    {
+     "say": "And they've conceded four.",
+     "ko": "그리고 4골만 내줬습니다."
+    }
+   ]
+  },
+  {
+   "type": "run",
+   "m": 2,
+   "title": "Everton since their last win",
+   "side": "away",
+   "games": [
+    [
+     "Brentford",
+     "0-4",
+     "L"
+    ],
+    [
+     "Liverpool",
+     "1-1",
+     "D"
+    ],
+    [
+     "Villa",
+     "1-2",
+     "L"
+    ],
+    [
+     "Fulham",
+     "2-2",
+     "D"
+    ],
+    [
+     "Brighton",
+     "1-2",
+     "L"
+    ],
+    [
+     "Forest",
+     "1-2",
+     "L"
+    ],
+    [
+     "Sunderland",
+     "0-2",
+     "L"
+    ],
+    [
+     "Man City",
+     "0-0",
+     "D"
+    ]
+   ],
+   "n": "7",
+   "label": "goals in nine away games\nall season",
+   "source": "Data: ESPN, league games to 30 December. Everton’s score first.",
+   "lines": [
+    {
+     "say": "Everton haven't won since the sixth of November. Eight games, three draws, five defeats.",
+     "ko": "에버턴은 11월 6일 이후로 이기지 못했습니다. 8경기에서 3무 5패입니다."
+    },
+    {
+     "say": "And away from home, they've scored seven goals in nine games all season.",
+     "ko": "그리고 원정에서는 시즌 내내 9경기 7골에 그쳤습니다."
+    }
+   ]
+  },
+  {
+   "type": "squad",
+   "m": 2,
+   "title": "A familiar face up front",
+   "side": "home",
+   "cols": 14,
+   "total": 27,
+   "n": 10,
+   "label": "of Leeds’ 27 league goals came\nfrom Dominic Calvert-Lewin",
+   "source": "Data: ESPN, league games to 30 December.",
+   "lines": [
+    {
+     "say": "They'll know the man they have to stop. Dominic Calvert-Lewin spent nine years at Everton. He's scored ten of Leeds' twenty-seven league goals this season.",
+     "ko": "막아야 할 선수는 에버턴이 잘 아는 얼굴입니다. 도미닉 칼버트르윈은 에버턴에서 9년을 뛰었습니다. 올 시즌 리즈의 리그 27골 중 10골을 넣었습니다."
+    }
+   ]
+  },
+  {
+   "type": "dots",
+   "m": 2,
+   "title": "Is the Leeds defence this good?",
+   "secondAt": 1,
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "side": "ink",
+     "label": "Shots on target Leeds have faced",
+     "n": 70
+    },
+    {
+     "side": "ink",
+     "label": "Goals they’ve conceded",
+     "n": 14
+    }
+   ],
+   "lines": [
+    {
+     "say": "There is a reason for some caution, though. Leeds have faced seventy shots on target this season.",
+     "ko": "다만 조심할 이유도 있습니다. 리즈는 올 시즌 유효슈팅 70개를 맞았습니다."
+    },
+    {
+     "say": "Only fourteen went in. That's one in five, when the league average is closer to one in three. Some of that is good goalkeeping. Some of it probably won't last.",
+     "ko": "그중 14개만 골이 됐습니다. 5개 중 1개꼴인데, 리그 평균은 3개 중 1개에 가깝습니다. 골키퍼가 잘한 몫도 있지만, 일부는 오래가기 어려워 보입니다."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "m": 2,
+   "title": "Who’s in and who’s out",
+   "source": "Team news: Sports Mole, LUFC News, Goal. Reports differ on Grealish.",
+   "cols": [
+    {
+     "side": "away",
+     "list": [
+      [
+       "Jack Grealish",
+       "Should be available again"
+      ],
+      [
+       "Christian Nørgaard",
+       "Out, Achilles"
+      ]
+     ]
+    },
+    {
+     "side": "home",
+     "at": 1,
+     "list": [
+      [
+       "Noah Okafor",
+       "Late decision"
+      ],
+      [
+       "Brenden Aaronson",
+       "Out"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "Everton held Manchester City to a goalless draw on Tuesday, and Jack Grealish should be back for this. He couldn't play in that one, because he's on loan from City.",
+     "ko": "에버턴은 화요일에 맨체스터 시티와 0-0으로 비겼고, 이번에는 잭 그릴리시가 돌아올 것으로 보입니다. 시티에서 임대 온 선수라 그 경기에는 나설 수 없었습니다."
+    },
+    {
+     "say": "For Leeds, Noah Okafor is the one to check. He's just come back from injury, and he'll be a late decision.",
+     "ko": "리즈에서는 노아 오카포를 확인해야 합니다. 부상에서 막 돌아온 선수라 출전 여부는 막판에 정해집니다."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 2,
+   "title": "Leeds v Everton: our call",
+   "chances": [
+    52,
+    27,
+    21
+   ],
+   "score": "2-0",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away. Team news not included.",
+   "lines": [
+    {
+     "say": "On the records, Leeds win this just over half the time. Everton win about one in five.",
+     "ko": "기록으로 보면 리즈가 절반을 조금 넘게 이깁니다. 에버턴은 다섯 번에 한 번꼴입니다."
+    },
+    {
+     "say": "We're going with Leeds, two nil. Everton can keep this tight for an hour, but it's hard to see where their goals come from. It's the call we feel best about.",
+     "ko": "저희는 리즈의 2-0 승리로 봅니다. 에버턴이 한 시간은 버틸 수 있겠지만, 골이 어디서 나올지 잘 보이지 않습니다. 세 경기 중 가장 자신 있는 예상입니다."
+    }
+   ]
+  },
+  {
+   "type": "calls",
+   "title": "Our three calls",
+   "scores": [
+    "0-1",
+    "2-1",
+    "2-0"
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "source": "Our own predictions, made on 31 December before team sheets.",
+   "lines": [
+    {
+     "say": "So that's Wolves by one, Wrexham two one, and Leeds two nil.",
+     "ko": "정리하면 울버햄튼 한 골 차 승리, 렉섬 2-1, 리즈 2-0입니다."
+    }
+   ]
+  },
+  {
+   "type": "checks",
+   "title": "Check these before kick-off",
+   "source": "Forecast: Met Office, via Yahoo News UK, 30 December.",
+   "items": [
+    [
+     "Millwall",
+     "Who plays left-back?"
+    ],
+    [
+     "Wrexham",
+     "Is Max Cleworth fit?"
+    ],
+    [
+     "Leeds",
+     "Does Noah Okafor start?"
+    ],
+    [
+     "Weather",
+     "Rain likely in London, maybe snow on Welsh hills"
+    ]
+   ],
+   "lines": [
+    {
+     "say": "Team news can change all of this, so check three things when the line-ups come out. Who plays left-back for Millwall, whether Max Cleworth is fit for Wrexham, and whether Okafor starts for Leeds.",
+     "ko": "선수 명단에 따라 모두 달라질 수 있으니 선발이 나오면 세 가지를 확인하세요. 밀월의 왼쪽 수비가 누구인지, 렉섬의 맥스 클레워스가 뛸 수 있는지, 리즈의 오카포가 선발인지입니다."
+    },
+    {
+     "say": "Afterwards, we'll come back and go through what we got right and what we got wrong. What are your three scores? Tell us in the comments.",
+     "ko": "경기가 끝나면 돌아와서 무엇이 맞고 무엇이 틀렸는지 짚어 보겠습니다. 여러분이 보는 세 경기 스코어는 어떤가요? 댓글로 알려 주세요."
+    }
+   ]
+  }
+ ]
+}
