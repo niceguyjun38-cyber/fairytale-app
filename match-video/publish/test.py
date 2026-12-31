@@ -129,7 +129,7 @@ class Test(unittest.TestCase):
 
     def test_wrong_channel(self):
         self.s["title"] = "Other"; r = self.go(only=["short"]); self.assertIn("'Other' 에 연결돼", r.stdout); self.assertEqual(self.count()["PUT /youtube-session"], 0)
-        self.s["user"] = "other.studio"; r = self.go(only=["cards"], channels=["instagram"]); self.assertIn("'@other.studio' 에 연결돼", r.stdout); self.assertEqual(self.count()["POST /media_publish"], 0)
+        self.s["calls"].clear(); self.s["user"] = "other.studio"; r = self.go(only=["cards"], channels=["instagram"]); self.assertIn("'@other.studio' 에 연결돼", r.stdout); self.assertEqual(self.count()["POST /media_publish"], 0)
 
     def test_check(self):
         r = self.go(mode="check"); self.assertEqual(r.returncode, 0); self.assertIn("@outshotfc", r.stdout); self.assertEqual({n.split()[0] for n in self.count()} - {"GET"}, {"POST"}); self.assertEqual(self.count()["POST /token"], 1)
