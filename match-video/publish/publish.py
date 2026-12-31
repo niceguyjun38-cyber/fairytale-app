@@ -15,6 +15,7 @@ ROOT = HERE.parent
 WORK = pathlib.Path(os.environ.get("OUTSHOT_DIR", HERE))  # 시험할 때만 바꾼다
 KST = timezone(timedelta(hours=9))
 SECRETS = ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN", "META_PAGE_TOKEN")
+CHANNEL = "Outshot FC"  # 다른 채널이나 페이지에 연결되면 올리지 않는다
 V = "v27.0"
 GRAPH = os.environ.get("GRAPH_URL", "https://graph.facebook.com")
 GRAPH_VIDEO = os.environ.get("GRAPH_VIDEO_URL", "https://graph-video.facebook.com")
@@ -302,7 +303,9 @@ def connect(need):
                 c = YouTube()
             elif not meta: raise Fail(merr)
             else: c = Instagram(meta) if ch == "instagram" else Facebook(meta)
-            c.label = c.who(); ok[ch] = c
+            c.label = c.who()
+            if ch != "instagram" and c.label.strip().casefold() != CHANNEL.casefold(): raise Fail(f"{CHANNEL} 이 아니라 '{c.label}' 에 연결돼 있습니다. 열쇠를 다시 받아야 합니다")
+            ok[ch] = c
         except (Fail, KeyError) as e: why[ch] = str(e)
     return ok, why
 

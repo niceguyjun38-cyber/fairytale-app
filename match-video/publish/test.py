@@ -30,7 +30,7 @@ class Fake(BaseHTTPRequestHandler):
         if p == "/token": return self.reply(200, {"access_token": "ya29.fake", "expires_in": 3599}) if q.get("refresh_token") == TOK["YT_REFRESH_TOKEN"] else self.reply(400, {"error": "invalid_grant"})
         if "youtube" in p:
             if auth != "Bearer ya29.fake": return self.reply(401, {"error": {"message": "bad auth"}})
-            if p.endswith("/channels"): return self.reply(200, {"items": [{"snippet": {"title": "Outshot FC"}}]})
+            if p.endswith("/channels"): return self.reply(200, {"items": [{"snippet": {"title": s["title"]}}]})
             if p.endswith("/videos") and m == "POST": return self.reply(200, {}, Location=f"http://127.0.0.1:{self.server.server_port}/youtube-session?total={self.headers['X-Upload-Content-Length']}")
             if p == "/youtube-session":
                 total, r = int(q["total"]), self.headers["Content-Range"]
@@ -59,7 +59,7 @@ class Fake(BaseHTTPRequestHandler):
 class Test(unittest.TestCase):
     def setUp(self):
         self.srv = ThreadingHTTPServer(("127.0.0.1", 0), Fake); self.srv.handle_error = lambda *a: None
-        self.s = self.srv.s = {"calls": [], "fail": {}, "got": 0, "cut": 0, "n": 0, "poll": 0, "ig": True}
+        self.s = self.srv.s = {"calls": [], "fail": {}, "got": 0, "cut": 0, "n": 0, "poll": 0, "ig": True, "title": "Outshot FC"}
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
         self.d = pathlib.Path(tempfile.mkdtemp()); (self.d / "jobs").mkdir(); md = self.d / "media/t"; md.mkdir(parents=True)
         (md / "a.mp4").write_bytes(os.urandom(5000)); (md / "a.png").write_bytes(b"png"); (md / "a.srt").write_text("1\n00:00:00,000 --> 00:00:01,000\nHello\n")
@@ -126,6 +126,9 @@ class Test(unittest.TestCase):
 
     def test_thumbnail_failure_is_a_warning(self):
         self.s["fail"]["thumbnails"] = (9, 403, "verify phone"); r = self.go(only=["full"]); self.assertEqual(r.returncode, 0); self.assertIn("섬네일 실패", r.stdout)
+
+    def test_wrong_channel(self):
+        self.s["title"] = "Other"; r = self.go(only=["short"]); self.assertIn("'Other' 에 연결돼", r.stdout); self.assertEqual(self.count()["PUT /youtube-session"], 0)
 
     def test_check(self):
         r = self.go(mode="check"); self.assertEqual(r.returncode, 0); self.assertIn("@outshotfc", r.stdout); self.assertEqual({n.split()[0] for n in self.count()} - {"GET"}, {"POST"}); self.assertEqual(self.count()["POST /token"], 1)
