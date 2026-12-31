@@ -24,3 +24,7 @@ python3 build.py $E                                    # out/<id>.mp4
 - `channel.mjs` 는 채널 이미지를, `channel/SETUP.md` 는 채널에 붙여 넣을 글과 무료·유료 구성을 담는다.
 - 여러 경기를 한 편에 묶을 때는 `matches` 에 경기를 넣고 장마다 `m`(경기 순서)을 적는다. 첫 장은 `fixtures`, 경기 시작은 `match`, 예상은 `call`.
 - 대본 줄마다 `ko`(한글 번역)를 함께 적는다. `node script.mjs $E` 가 화면 그림과 번호가 붙은 대본집 PDF를 만든다.
+
+## 인스타그램·페이스북
+`episodes/social-*.json` 하나로 캐러셀(1080x1350, `out/<id>-carousel/`)과 짧은 세로 영상(1080x1920)을 함께 만든다.
+`node social.mjs $E` → `python3 voice.py $E` → `python3 build.py $E`. 번역집은 `node script-social.mjs 결과.pdf episodes/social-*.json`.

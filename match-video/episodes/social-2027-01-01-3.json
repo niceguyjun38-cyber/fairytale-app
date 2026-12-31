@@ -1,0 +1,180 @@
+{
+ "id": "social-2027-01-01-3",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Leeds United",
+  "short": "Leeds",
+  "espn": 357,
+  "color": "#FFCD00",
+  "text": "#14181b",
+  "on": "#14181b"
+ },
+ "away": {
+  "name": "Everton",
+  "short": "Everton",
+  "espn": 368,
+  "color": "#003399"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 1",
+   "when": "20:00 GMT, Elland Road",
+   "title": "Everton rarely score away. Leeds rarely concede at home.",
+   "lines": [
+    {
+     "say": "Everton hardly score away from home. Leeds hardly concede at home. So is this one simple?",
+     "ko": "에버턴은 원정에서 거의 못 넣고, 리즈는 홈에서 거의 안 내줍니다. 그럼 뻔한 경기일까요?"
+    }
+   ],
+   "ko": "에버턴은 원정에서 거의 못 넣습니다. 리즈는 홈에서 거의 안 내줍니다."
+  },
+  {
+   "type": "big",
+   "title": "Leeds are unbeaten\nat home",
+   "text": "Eight games at Elland Road this season, with five wins and three draws.",
+   "lines": [
+    {
+     "say": "Leeds are unbeaten at Elland Road. Fifteen goals scored, four conceded.",
+     "ko": "리즈는 홈에서 무패입니다. 15골을 넣고 4골만 내줬습니다."
+    }
+   ],
+   "side": "home",
+   "items": [
+    {
+     "n": "15",
+     "l": "goals scored at home"
+    },
+    {
+     "n": "4",
+     "l": "goals conceded at home"
+    }
+   ],
+   "ko": "리즈는 홈에서 무패입니다. 홈 15득점, 4실점. 올 시즌 엘런드 로드 8경기에서 5승 3무입니다."
+  },
+  {
+   "type": "run",
+   "title": "Everton have gone\neight without a win",
+   "text": "Three draws and five defeats. Away from home, they’ve scored seven in nine games all season.",
+   "lines": [
+    {
+     "say": "Everton haven't won in eight, and they've scored seven in nine away games.",
+     "ko": "에버턴은 8경기째 승리가 없고, 원정 9경기에서 7골에 그쳤습니다."
+    }
+   ],
+   "side": "away",
+   "source": "Data: ESPN, to 30 Dec. Everton’s score first",
+   "games": [
+    [
+     "Brentford",
+     "0-4",
+     "L"
+    ],
+    [
+     "Liverpool",
+     "1-1",
+     "D"
+    ],
+    [
+     "Villa",
+     "1-2",
+     "L"
+    ],
+    [
+     "Fulham",
+     "2-2",
+     "D"
+    ],
+    [
+     "Brighton",
+     "1-2",
+     "L"
+    ],
+    [
+     "Forest",
+     "1-2",
+     "L"
+    ],
+    [
+     "Sunderland",
+     "0-2",
+     "L"
+    ],
+    [
+     "Man City",
+     "0-0",
+     "D"
+    ]
+   ],
+   "ko": "에버턴은 8경기째 승리가 없습니다. 3무 5패. 원정에서는 시즌 내내 9경기 7골입니다."
+  },
+  {
+   "type": "dots",
+   "title": "They know this\nstriker well",
+   "text": "Dominic Calvert-Lewin spent nine years at Everton before he joined Leeds.",
+   "lines": [
+    {
+     "say": "And they know the striker. Dominic Calvert-Lewin spent nine years at Everton. He's got ten this season.",
+     "ko": "상대 공격수도 잘 아는 얼굴입니다. 도미닉 칼버트르윈은 에버턴에서 9년을 뛰었고, 올 시즌 10골입니다."
+    }
+   ],
+   "side": "home",
+   "cols": 9,
+   "total": 27,
+   "n": 10,
+   "label": "of Leeds’ 27 goals\nare Calvert-Lewin’s",
+   "ko": "에버턴이 잘 아는 공격수. 리즈의 27골 중 10골이 칼버트르윈입니다. 리즈에 오기 전 에버턴에서 9년을 뛰었습니다."
+  },
+  {
+   "type": "dots",
+   "title": "One reason\nfor caution",
+   "text": "Teams usually score about one in three of those. Against Leeds it’s one in five, and that may not last.",
+   "lines": [
+    {
+     "say": "One warning, though. Only one in five shots on target against Leeds has gone in. That may not last.",
+     "ko": "다만 주의할 점이 있습니다. 리즈가 맞은 유효슈팅은 5개 중 1개만 골이 됐습니다. 오래가지 않을 수 있습니다."
+    }
+   ],
+   "side": "ink",
+   "cols": 14,
+   "total": 70,
+   "n": 14,
+   "label": "goals from 70 shots\non target against Leeds",
+   "ko": "조심할 이유 하나. 리즈가 맞은 유효슈팅 70개 중 14골. 보통은 3개 중 1개가 들어가는데 리즈 상대로는 5개 중 1개입니다. 오래가지 않을 수 있습니다."
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nLeeds, two nil",
+   "text": "Everton can keep this tight for an hour, but it’s hard to see where their goals come from.",
+   "lines": [
+    {
+     "say": "We're going with Leeds, two nil. It's hard to see where Everton's goals come from.",
+     "ko": "저희 예상은 리즈의 2-0 승리입니다. 에버턴의 골이 어디서 나올지 잘 보이지 않습니다."
+    }
+   ],
+   "score": "2-0",
+   "chances": [
+    52,
+    27,
+    21
+   ],
+   "source": "From season records, before team news",
+   "ko": "저희 예상: 리즈 2-0. 에버턴이 한 시간은 버틸 수 있겠지만, 골이 어디서 나올지 잘 보이지 않습니다."
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three New Year’s Day games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 새해 첫날 세 경기의 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}

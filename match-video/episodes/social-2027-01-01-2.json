@@ -1,0 +1,199 @@
+{
+ "id": "social-2027-01-01-2",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Wrexham",
+  "short": "Wrexham",
+  "espn": 352,
+  "color": "#C8142F"
+ },
+ "away": {
+  "name": "Bolton Wanderers",
+  "short": "Bolton",
+  "espn": 358,
+  "color": "#1B2F66"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 1",
+   "when": "15:00 GMT, Racecourse Ground",
+   "title": "Bolton beat Wrexham with five shots. Can they do it again?",
+   "lines": [
+    {
+     "say": "Three weeks ago, Bolton beat Wrexham with just five shots. Can they do it again?",
+     "ko": "3주 전 볼턴은 슈팅 5개로 렉섬을 이겼습니다. 또 할 수 있을까요?"
+    }
+   ],
+   "ko": "볼턴은 슈팅 5개로 렉섬을 이겼습니다. 또 할 수 있을까요?"
+  },
+  {
+   "type": "bars",
+   "title": "13 shots, but only\nthree on target",
+   "text": "Bolton won 1-0 on 11 December. Wrexham had more of the ball and didn’t do enough with it.",
+   "lines": [
+    {
+     "say": "Wrexham had thirteen that night, but only three were on target.",
+     "ko": "그날 렉섬의 슈팅은 13개였지만 유효슈팅은 3개뿐이었습니다."
+    }
+   ],
+   "left": "Wrexham",
+   "right": "Bolton",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 13,
+     "b": 5,
+     "sa": "home",
+     "sb": "away"
+    },
+    {
+     "l": "On target",
+     "a": 3,
+     "b": 3,
+     "sa": "home",
+     "sb": "away"
+    }
+   ],
+   "ko": "렉섬 슈팅 13개, 유효슈팅은 3개뿐. 12월 11일 볼턴이 1-0으로 이겼습니다. 렉섬은 공을 더 오래 가졌지만 제대로 살리지 못했습니다."
+  },
+  {
+   "type": "big",
+   "title": "Wrexham need\nthe first goal",
+   "text": "When they’ve conceded first this season, it’s four draws and six defeats.",
+   "lines": [
+    {
+     "say": "Wrexham need the first goal. When they've conceded first this season, they haven't won once.",
+     "ko": "렉섬에는 첫 골이 필요합니다. 올 시즌 먼저 실점한 경기에서는 한 번도 못 이겼습니다."
+    }
+   ],
+   "side": "home",
+   "items": [
+    {
+     "n": "9/13",
+     "l": "games won after scoring first"
+    },
+    {
+     "n": "0/10",
+     "l": "games won after conceding first"
+    }
+   ],
+   "ko": "렉섬에는 첫 골이 필요합니다. 먼저 넣은 13경기에서 9승, 먼저 내준 10경기에서 0승(4무 6패)."
+  },
+  {
+   "type": "bins",
+   "title": "Bolton concede late",
+   "text": "They’ve let in 44 goals this season, and 21 of them came after the hour.",
+   "lines": [
+    {
+     "say": "And Bolton concede late. Twenty-one of their forty-four came after the hour.",
+     "ko": "그리고 볼턴은 후반 늦게 실점합니다. 44실점 중 21골이 60분 이후였습니다."
+    }
+   ],
+   "side": "away",
+   "hotFrom": 4,
+   "rows": [
+    [
+     "1-15",
+     8
+    ],
+    [
+     "16-30",
+     3
+    ],
+    [
+     "31-45",
+     7
+    ],
+    [
+     "46-60",
+     5
+    ],
+    [
+     "61-75",
+     9
+    ],
+    [
+     "76+",
+     12
+    ]
+   ],
+   "ko": "볼턴은 늦게 실점합니다. 올 시즌 44실점 중 21골이 60분 이후에 나왔습니다."
+  },
+  {
+   "type": "news",
+   "title": "Both are missing\nforwards",
+   "text": "Sam Dalby is Bolton’s top scorer with seven, and he missed the last meeting.",
+   "lines": [
+    {
+     "say": "Both are missing forwards, but Bolton do have their top scorer, Sam Dalby, back.",
+     "ko": "두 팀 다 공격수가 빠졌지만, 볼턴은 최다 득점자 샘 돌비가 돌아왔습니다."
+    }
+   ],
+   "source": "Team news: Sports Mole, SI",
+   "cols": [
+    {
+     "side": "home",
+     "list": [
+      [
+       "Broadhead",
+       "Suspended"
+      ],
+      [
+       "Windass, O’Hare, Smith",
+       "Injured"
+      ]
+     ]
+    },
+    {
+     "side": "away",
+     "list": [
+      [
+       "Hardie",
+       "Can’t face parent club"
+      ],
+      [
+       "Dalby",
+       "Back from injury"
+      ]
+     ]
+    }
+   ],
+   "ko": "두 팀 다 공격수가 빠졌습니다. 렉섬은 브로드헤드 정지, 윈다스·오헤어·스미스 부상. 볼턴은 하디가 원소속팀 상대라 출전 불가, 돌비는 부상 복귀. 돌비는 7골로 볼턴 최다 득점자이며 지난 맞대결에는 없었습니다."
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nWrexham, just",
+   "text": "This is the one we’re least sure about. If Bolton score first, we’re probably wrong.",
+   "lines": [
+    {
+     "say": "We'll say two one Wrexham. If Bolton score first, we're probably wrong.",
+     "ko": "저희 예상은 렉섬의 2-1 승리입니다. 볼턴이 먼저 넣으면 아마 틀릴 겁니다."
+    }
+   ],
+   "score": "2-1",
+   "chances": [
+    43,
+    26,
+    31
+   ],
+   "source": "From season records, before team news",
+   "ko": "저희 예상: 렉섬의 근소한 승리. 가장 자신 없는 경기입니다. 볼턴이 먼저 넣으면 아마 틀릴 겁니다."
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three New Year’s Day games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 새해 첫날 세 경기의 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}

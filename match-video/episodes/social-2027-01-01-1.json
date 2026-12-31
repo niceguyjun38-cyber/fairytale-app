@@ -1,0 +1,156 @@
+{
+ "id": "social-2027-01-01-1",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Millwall",
+  "short": "Millwall",
+  "espn": 391,
+  "color": "#0B1F5B"
+ },
+ "away": {
+  "name": "Wolverhampton Wanderers",
+  "short": "Wolves",
+  "espn": 380,
+  "color": "#FDB913",
+  "text": "#14181b",
+  "on": "#14181b"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 1",
+   "when": "12:30 GMT, The Den",
+   "title": "Wolves keep outshooting teams. They’ve stopped winning.",
+   "lines": [
+    {
+     "say": "Wolves keep outshooting teams, but they've stopped winning. Can Millwall take advantage?",
+     "ko": "울버햄튼은 계속 슈팅에서 앞서는데 이기지를 못합니다. 밀월이 이 틈을 노릴 수 있을까요?"
+    }
+   ],
+   "ko": "울버햄튼은 계속 슈팅에서 앞섭니다. 그런데 이기지를 못합니다."
+  },
+  {
+   "type": "bars",
+   "title": "78 shots to 39,\nand no wins",
+   "text": "That’s Wolves’ last four games. At Norwich they had an extra man all second half and still lost 3-1.",
+   "lines": [
+    {
+     "say": "In their last four, they've had seventy-eight shots to thirty-nine. They haven't won any of them.",
+     "ko": "최근 4경기 슈팅은 78 대 39. 그런데 한 번도 못 이겼습니다."
+    }
+   ],
+   "left": "Wolves",
+   "right": "Opponents",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 78,
+     "b": 39,
+     "sa": "away",
+     "sb": "ink"
+    },
+    {
+     "l": "Goals",
+     "a": 4,
+     "b": 6,
+     "sa": "away",
+     "sb": "ink"
+    }
+   ],
+   "ko": "슈팅 78 대 39, 그런데 0승. 울버햄튼의 최근 4경기입니다. 노리치 원정에서는 후반 내내 한 명이 더 많고도 3-1로 졌습니다."
+  },
+  {
+   "type": "dots",
+   "title": "Now their top scorer\nis suspended",
+   "text": "Adam Armstrong was sent off at Watford on Tuesday, so he misses this one.",
+   "lines": [
+    {
+     "say": "Now Adam Armstrong is suspended. He's scored nine of their forty goals.",
+     "ko": "이제 애덤 암스트롱까지 출전 정지입니다. 팀의 40골 중 9골을 넣은 선수입니다."
+    }
+   ],
+   "side": "away",
+   "cols": 10,
+   "total": 40,
+   "n": 9,
+   "label": "of Wolves’ 40 goals\nare Armstrong’s",
+   "ko": "이제 최다 득점자가 출전 정지. 애덤 암스트롱은 화요일 왓퍼드전에서 퇴장당해 이 경기에 못 나옵니다."
+  },
+  {
+   "type": "big",
+   "title": "Millwall score late",
+   "text": "Only West Ham have more in the Championship. On Tuesday Millwall were 2-1 down with ten minutes left, and won 4-2.",
+   "lines": [
+    {
+     "say": "Millwall score late. Eleven goals from the seventy-sixth minute on.",
+     "ko": "밀월은 막판에 강합니다. 76분 이후에 넣은 골이 11골입니다."
+    }
+   ],
+   "side": "home",
+   "items": [
+    {
+     "n": "11",
+     "l": "goals from the 76th minute on"
+    }
+   ],
+   "ko": "밀월은 늦게 넣습니다. 76분 이후 11골. 챔피언십에서 웨스트햄만 더 많습니다. 화요일에는 10분 남기고 2-1로 지다가 4-2로 이겼습니다."
+  },
+  {
+   "type": "big",
+   "title": "But not often against\ngood teams",
+   "text": "Twelve games against each half of the current table. The difference is huge, and Wolves are third.",
+   "lines": [
+    {
+     "say": "But against the top half of the table, they've scored seven in twelve games.",
+     "ko": "하지만 상위권 절반 팀을 상대로는 12경기 7골입니다."
+    }
+   ],
+   "side": "home",
+   "items": [
+    {
+     "n": "23",
+     "l": "goals v the bottom half"
+    },
+    {
+     "n": "7",
+     "l": "goals v the top half"
+    }
+   ],
+   "ko": "하지만 강팀 상대로는 드뭅니다. 하위권 절반 상대 23골, 상위권 절반 상대 7골. 각각 12경기입니다. 차이가 크고, 울버햄튼은 3위입니다."
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nWolves by one",
+   "text": "Wolves give up fewer shots than anyone in the division. If it’s level after 75 minutes, though, that’s Millwall’s part of the game.",
+   "lines": [
+    {
+     "say": "We're going with Wolves, one nil. But if it's level late on, watch Millwall.",
+     "ko": "저희 예상은 울버햄튼의 1-0 승리입니다. 다만 막판까지 동점이면 밀월을 주목하세요."
+    }
+   ],
+   "score": "0-1",
+   "chances": [
+    30,
+    25,
+    45
+   ],
+   "source": "From season records, before team news",
+   "ko": "저희 예상: 울버햄튼 한 골 차. 리그에서 슈팅을 가장 적게 내주는 팀입니다. 다만 75분이 지나도 동점이면 그때부터는 밀월의 시간입니다."
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three New Year’s Day games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 새해 첫날 세 경기의 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}
