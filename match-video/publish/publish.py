@@ -304,7 +304,8 @@ def connect(need):
             elif not meta: raise Fail(merr)
             else: c = Instagram(meta) if ch == "instagram" else Facebook(meta)
             c.label = c.who()
-            if ch != "instagram" and c.label.strip().casefold() != CHANNEL.casefold(): raise Fail(f"{CHANNEL} 이 아니라 '{c.label}' 에 연결돼 있습니다. 열쇠를 다시 받아야 합니다")
+            right = "outshot" in c.label.casefold() if ch == "instagram" else c.label.strip().casefold() == CHANNEL.casefold()
+            if not right: raise Fail(f"{CHANNEL} 이 아니라 '{c.label}' 에 연결돼 있습니다. 열쇠를 다시 받아야 합니다")
             ok[ch] = c
         except (Fail, KeyError) as e: why[ch] = str(e)
     return ok, why
