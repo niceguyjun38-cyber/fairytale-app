@@ -1,0 +1,149 @@
+{
+ "id": "social-2027-01-02-3",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Manchester City",
+  "short": "Man City",
+  "espn": 382,
+  "color": "#6CABDD",
+  "text": "#14181b",
+  "on": "#14181b"
+ },
+ "away": {
+  "name": "Tottenham Hotspur",
+  "short": "Tottenham",
+  "espn": 367,
+  "color": "#132257"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 3",
+   "when": "Sunday 16:30 GMT, Etihad Stadium",
+   "title": "City won their first seven. Then it got harder.",
+   "lines": [
+    {
+     "say": "Manchester City won their first seven games. Since then, they've won three of eleven.",
+     "ko": "맨체스터 시티는 개막 7연승을 했습니다. 그 뒤로는 11경기 3승입니다."
+    }
+   ],
+   "ko": "시티는 개막 7연승. 그 뒤로 어려워졌습니다."
+  },
+  {
+   "type": "big",
+   "title": "Then it\nslowed down",
+   "text": "They’re second, six points behind Arsenal, with five draws and three defeats since October.",
+   "lines": [
+    {
+     "say": "Seven out of seven, then three out of eleven. They're six points behind Arsenal now.",
+     "ko": "7전 7승, 그다음 11경기 3승. 지금은 아스널에 6점 뒤져 있습니다."
+    }
+   ],
+   "ko": "그러다 주춤했습니다. 10월 이후 5무 3패로, 아스널에 6점 뒤진 2위입니다.",
+   "side": "home",
+   "items": [
+    {
+     "n": "7/7",
+     "l": "wins to start"
+    },
+    {
+     "n": "3/11",
+     "l": "wins since"
+    }
+   ]
+  },
+  {
+   "type": "dots",
+   "title": "So much depends\non Haaland",
+   "text": "Nobody else at City has more than five. In the five games he hasn’t scored, they’ve won once.",
+   "lines": [
+    {
+     "say": "So much of it is Haaland. Sixteen of their thirty-four goals. Nobody else has more than five.",
+     "ko": "홀란의 비중이 아주 큽니다. 34골 중 16골. 다른 선수는 5골이 최다입니다."
+    }
+   ],
+   "ko": "홀란에게 크게 기댑니다. 다른 선수는 5골이 최다. 홀란이 못 넣은 5경기에서는 한 번 이겼습니다.",
+   "side": "home",
+   "cols": 12,
+   "total": 34,
+   "n": 16,
+   "label": "of City’s 34 goals\nare Haaland’s"
+  },
+  {
+   "type": "bars",
+   "title": "Spurs need\nMaddison",
+   "text": "Points per game: 2.0 when he starts, 0.8 when he doesn’t. He started Tuesday on the bench.",
+   "lines": [
+    {
+     "say": "For Tottenham it's James Maddison. They score twice as many when he starts.",
+     "ko": "토트넘에서는 제임스 매디슨입니다. 그가 선발이면 득점이 두 배입니다."
+    }
+   ],
+   "ko": "토트넘은 매디슨이 필요합니다. 선발이면 경기당 승점 2.0, 아니면 0.8. 화요일에는 벤치에서 시작했습니다.",
+   "left": "Maddison starts",
+   "right": "He doesn’t",
+   "rows": [
+    {
+     "l": "Goals per game",
+     "a": "1.5",
+     "b": "0.7",
+     "sa": "away",
+     "sb": "grey"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "title": "And goals away\nare a problem",
+   "text": "Tottenham defend well, with 18 conceded in 18 games. But they’ve scored six away goals all season.",
+   "lines": [
+    {
+     "say": "And they've failed to score in half of their away games.",
+     "ko": "그리고 원정 경기의 절반에서 득점하지 못했습니다."
+    }
+   ],
+   "ko": "원정 득점이 문제입니다. 18경기 18실점으로 수비는 좋지만, 원정 득점은 시즌 내내 6골입니다.",
+   "side": "away",
+   "items": [
+    {
+     "n": "4/8",
+     "l": "away games without a goal"
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nCity by one",
+   "text": "City have conceded in seven of nine home games, so we’d give Spurs a goal.",
+   "lines": [
+    {
+     "say": "We're going City, two one. If Maddison starts, it could be a lot closer.",
+     "ko": "저희 예상은 시티의 2-1 승리입니다. 매디슨이 선발이면 훨씬 팽팽할 수 있습니다."
+    }
+   ],
+   "ko": "저희 예상: 시티 한 골 차. 시티는 홈 9경기 중 7경기에서 실점했으니 토트넘도 한 골은 넣을 것 같습니다.",
+   "score": "2-1",
+   "chances": [
+    47,
+    25,
+    28
+   ],
+   "source": "From season records, before team news"
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}

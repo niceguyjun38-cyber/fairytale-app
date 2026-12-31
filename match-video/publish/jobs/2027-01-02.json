@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-02",
+ "sources": {
+  "full.mp4": "out/en-2027-01-02.mp4",
+  "full.srt": "out/en-2027-01-02.srt",
+  "full.png": "channel/thumb-2027-01-02.png",
+  "brighton.mp4": "out/social-2027-01-02-1.mp4",
+  "brighton.srt": "out/social-2027-01-02-1.srt",
+  "chelsea.mp4": "out/social-2027-01-02-2.mp4",
+  "chelsea.srt": "out/social-2027-01-02-2.srt",
+  "city.mp4": "out/social-2027-01-02-3.mp4",
+  "city.srt": "out/social-2027-01-02-3.srt"
+ },
+ "posts": [
+  {
+   "key": "full",
+   "name": "전체 영상",
+   "before": "2027-01-02T21:30:00+09:00",
+   "ko": "새해 첫 주말 프리미어리그 세 경기의 전체 분석 영상입니다. 여섯 팀의 올 시즌 리그 경기를 모두 살펴보고, 눈에 띈 점과 예상 스코어를 담았다는 소개입니다.",
+   "youtube": {
+    "title": "Brighton v Man United, Chelsea v Newcastle, Man City v Tottenham: Who Wins?",
+    "description": "Three Premier League games on the first weekend of 2027. We went through every league game these six teams have played this season. Here's what stood out, and our predicted scores.\n\n0:00 Intro\n0:27 Brighton v Man United\n2:22 Chelsea v Newcastle\n4:30 Man City v Tottenham\n6:19 Our three calls\n\nKick-off times (GMT): Brighton v Man United, Saturday 12:30. Chelsea v Newcastle, Sunday 14:00. Man City v Tottenham, Sunday 16:30.\n\nData: ESPN, league games to 30 December 2026. Team news: Yahoo Sports, TNT Sports, Sports Illustrated, The Standard, The False 9, The Sports Bank and club sites. Correct on 31 December, before line-ups.\nNarration uses an AI-generated voice. Outshot FC is not affiliated with any club or league.\n\n#PremierLeague #MUFC #CFC",
+    "tags": [
+     "brighton v man united",
+     "chelsea v newcastle",
+     "man city v tottenham",
+     "premier league preview",
+     "premier league predictions",
+     "manchester united",
+     "chelsea",
+     "manchester city",
+     "tottenham",
+     "newcastle united",
+     "brighton",
+     "football analysis"
+    ],
+    "video": "full.mp4",
+    "thumb": "full.png",
+    "srt": "full.srt",
+    "playlist": "Match Previews"
+   },
+   "facebook": {
+    "kind": "video",
+    "title": "Brighton v Man United, Chelsea v Newcastle, Man City v Tottenham: Who Wins?",
+    "video": "full.mp4",
+    "text": "Three Premier League games on the first weekend of 2027. We went through every league game these six teams have played this season.\n\nBrighton v Man United, Saturday 12:30 GMT\nChelsea v Newcastle, Sunday 14:00 GMT\nMan City v Tottenham, Sunday 16:30 GMT\n\nWhat are your three scores?\n\nNarration in the video is AI-generated. Data: ESPN.\n\n#PremierLeague"
+   }
+  },
+  {
+   "key": "brighton-short",
+   "name": "브라이턴 v 맨유 짧은 영상",
+   "before": "2027-01-02T21:30:00+09:00",
+   "ko": "맨유는 리그에서 슈팅이 가장 많은데 15위이고, 유일하게 원정 승리가 없습니다. 이번엔 홈 8경기에서 3골만 내준 브라이턴 원정입니다. 여러분의 스코어는?",
+   "youtube": {
+    "short": true,
+    "title": "Man United have the most shots in the league. They're 15th. #Shorts",
+    "description": "Manchester United have had more shots than anyone in the Premier League. They're fifteenth, and the only team without an away win.\n\nNext up is Brighton, who've conceded three goals in eight home games. What's your score?\n\nThe full breakdown of all three games is on this channel.\nNarration in the video is AI-generated. Data: ESPN.\n\n#MUFC #ManUtd #BHAFC #Brighton #PremierLeague",
+    "tags": [],
+    "video": "brighton.mp4",
+    "srt": "brighton.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Manchester United have had more shots than anyone in the Premier League. They're fifteenth, and the only team without an away win.\n\nNext up is Brighton, who've conceded three goals in eight home games. What's your score?\n\nFull breakdown of all three games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN.\n\n#MUFC #ManUtd #BHAFC #Brighton #PremierLeague",
+    "video": "brighton.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Manchester United have had more shots than anyone in the Premier League. They're fifteenth, and the only team without an away win.\n\nNext up is Brighton, who've conceded three goals in eight home games. What's your score?\n\nFull breakdown of all three games: {youtube}\nNarration in the video is AI-generated. Data: ESPN.\n\n#MUFC #ManUtd #BHAFC #Brighton #PremierLeague",
+    "video": "brighton.mp4"
+   }
+  },
+  {
+   "key": "chelsea-short",
+   "name": "첼시 v 뉴캐슬 짧은 영상",
+   "before": "2027-01-03T23:00:00+09:00",
+   "ko": "뉴캐슬은 원정에서 5승을 했는데 그중 4경기는 슈팅에서 밀렸습니다. 이번엔 댄 번 없이 첼시 원정입니다. 첼시로 봤지만 세 경기 중 가장 팽팽합니다. 여러분의 스코어는?",
+   "youtube": {
+    "short": true,
+    "title": "Newcastle keep winning away while being outshot. Can they do it at Chelsea? #Shorts",
+    "description": "Newcastle have won five away games this season, and they were outshot in four of them. Now they go to Chelsea without Dan Burn.\n\nWe've gone for Chelsea, but it's the closest of our three games. What's your score?\n\nThe full breakdown of all three games is on this channel.\nNarration in the video is AI-generated. Data: ESPN.\n\n#CFC #Chelsea #NUFC #Newcastle #PremierLeague",
+    "tags": [],
+    "video": "chelsea.mp4",
+    "srt": "chelsea.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Newcastle have won five away games this season, and they were outshot in four of them. Now they go to Chelsea without Dan Burn.\n\nWe've gone for Chelsea, but it's the closest of our three games. What's your score?\n\nFull breakdown of all three games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN.\n\n#CFC #Chelsea #NUFC #Newcastle #PremierLeague",
+    "video": "chelsea.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Newcastle have won five away games this season, and they were outshot in four of them. Now they go to Chelsea without Dan Burn.\n\nWe've gone for Chelsea, but it's the closest of our three games. What's your score?\n\nFull breakdown of all three games: {youtube}\nNarration in the video is AI-generated. Data: ESPN.\n\n#CFC #Chelsea #NUFC #Newcastle #PremierLeague",
+    "video": "chelsea.mp4"
+   }
+  },
+  {
+   "key": "city-short",
+   "name": "맨시티 v 토트넘 짧은 영상",
+   "before": "2027-01-04T01:30:00+09:00",
+   "ko": "맨시티는 개막 7연승 뒤 11경기에서 3승입니다. 토트넘은 매디슨이 선발일 때 득점이 두 배입니다. 매디슨이 일요일에 선발로 나올까요?",
+   "youtube": {
+    "short": true,
+    "title": "Man City won their first 7. Since then it's 3 in 11. #Shorts",
+    "description": "Manchester City won their first seven games. Since then they've won three of eleven.\n\nTottenham score twice as many when James Maddison starts. Does he start on Sunday, and what's your score?\n\nThe full breakdown of all three games is on this channel.\nNarration in the video is AI-generated. Data: ESPN.\n\n#MCFC #ManCity #THFC #Spurs #PremierLeague",
+    "tags": [],
+    "video": "city.mp4",
+    "srt": "city.srt"
+   },
+   "instagram": {
+    "kind": "reel",
+    "text": "Manchester City won their first seven games. Since then they've won three of eleven.\n\nTottenham score twice as many when James Maddison starts. Does he start on Sunday, and what's your score?\n\nFull breakdown of all three games on YouTube, link in bio.\nNarration in the video is AI-generated. Data: ESPN.\n\n#MCFC #ManCity #THFC #Spurs #PremierLeague",
+    "video": "city.mp4"
+   },
+   "facebook": {
+    "kind": "reel",
+    "text": "Manchester City won their first seven games. Since then they've won three of eleven.\n\nTottenham score twice as many when James Maddison starts. Does he start on Sunday, and what's your score?\n\nFull breakdown of all three games: {youtube}\nNarration in the video is AI-generated. Data: ESPN.\n\n#MCFC #ManCity #THFC #Spurs #PremierLeague",
+    "video": "city.mp4"
+   }
+  }
+ ]
+}

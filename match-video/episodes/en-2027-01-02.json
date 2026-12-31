@@ -1,0 +1,795 @@
+{
+ "id": "en-2027-01-02",
+ "wide": true,
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.0,
+ "source": "Data: ESPN, league games to 30 December.",
+ "matches": [
+  {
+   "league": "Premier League",
+   "day": "Saturday",
+   "time": "12:30",
+   "ground": "Amex Stadium, Brighton",
+   "home": {
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton",
+    "espn": 331,
+    "color": "#0057B8"
+   },
+   "away": {
+    "name": "Manchester United",
+    "short": "Man United",
+    "espn": 360,
+    "color": "#DA291C"
+   }
+  },
+  {
+   "league": "Premier League",
+   "day": "Sunday",
+   "time": "14:00",
+   "ground": "Stamford Bridge, London",
+   "home": {
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "espn": 363,
+    "color": "#034694"
+   },
+   "away": {
+    "name": "Newcastle United",
+    "short": "Newcastle",
+    "espn": 361,
+    "color": "#241F20"
+   }
+  },
+  {
+   "league": "Premier League",
+   "day": "Sunday",
+   "time": "16:30",
+   "ground": "Etihad Stadium, Manchester",
+   "home": {
+    "name": "Manchester City",
+    "short": "Man City",
+    "espn": 382,
+    "color": "#6CABDD",
+    "text": "#14181b",
+    "on": "#14181b"
+   },
+   "away": {
+    "name": "Tottenham Hotspur",
+    "short": "Tottenham",
+    "espn": 367,
+    "color": "#132257"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fixtures",
+   "date": "January 2-3",
+   "title": "Who wins, and what\nit could come down to",
+   "lines": [
+    {
+     "say": "First weekend of the new year, and three Premier League games worth a proper look.",
+     "ko": "새해 첫 주말입니다. 제대로 들여다볼 만한 프리미어리그 세 경기가 있습니다."
+    },
+    {
+     "say": "Brighton against Manchester United at half past twelve on Saturday. Then on Sunday, Chelsea against Newcastle at two, and Manchester City against Tottenham at half past four.",
+     "ko": "토요일 12시 30분 브라이턴 대 맨체스터 유나이티드. 일요일에는 2시 첼시 대 뉴캐슬, 4시 30분 맨체스터 시티 대 토트넘입니다. (영국 시간)"
+    },
+    {
+     "say": "We went through every league game these six have played this season. Here's what stood out, and the scores we'd go for.",
+     "ko": "이 여섯 팀이 올 시즌 치른 리그 경기를 전부 살펴봤습니다. 눈에 띈 점과 저희 예상 스코어를 말씀드리겠습니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 0,
+   "homePos": "3rd",
+   "awayPos": "15th",
+   "lines": [
+    {
+     "say": "We start on the south coast. Brighton are third. Manchester United are fifteenth, though they have just won two in a row.",
+     "ko": "남쪽 해안에서 시작합니다. 브라이턴은 3위입니다. 맨체스터 유나이티드는 15위지만, 최근 2연승을 했습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 0,
+   "title": "Brighton at home, eight games",
+   "side": "home",
+   "left": "Brighton",
+   "right": "Opponents",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Goals",
+     "a": 21,
+     "b": 3,
+     "at": 0
+    },
+    {
+     "l": "Shots",
+     "a": 164,
+     "b": 62,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Start with Brighton at home, because it's remarkable. Eight games, twenty-one goals scored, and three conceded.",
+     "ko": "먼저 브라이턴의 홈 기록입니다. 놀라운 수준입니다. 8경기에서 21골을 넣고 3골만 내줬습니다."
+    },
+    {
+     "say": "Teams go there and barely get a shot away. It's under eight a game, the fewest any side in the league gives up at home.",
+     "ko": "원정팀은 슈팅조차 제대로 못 합니다. 경기당 8개가 안 되는데, 홈에서 이보다 적게 내주는 팀은 리그에 없습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 0,
+   "title": "Man United, all 18 games",
+   "side": "away",
+   "left": "Man United",
+   "right": "Opponents",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 331,
+     "b": 218,
+     "at": 0
+    },
+    {
+     "l": "Goals",
+     "a": 25,
+     "b": 35,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "United are harder to explain. They've had three hundred and thirty-one shots this season, more than anyone else in the division.",
+     "ko": "유나이티드는 설명하기가 더 어렵습니다. 올 시즌 슈팅이 331개로 리그에서 가장 많습니다."
+    },
+    {
+     "say": "And they've been outscored, thirty-five to twenty-five. United need thirteen shots for a goal. Their opponents need six.",
+     "ko": "그런데 득점은 25 대 35로 밀립니다. 유나이티드는 한 골에 슈팅 13개가 필요하고, 상대 팀은 6개면 됩니다."
+    }
+   ]
+  },
+  {
+   "type": "run",
+   "m": 0,
+   "title": "Man United away from home",
+   "side": "away",
+   "games": [
+    [
+     "Hull",
+     "0-2",
+     "L"
+    ],
+    [
+     "Everton",
+     "2-2",
+     "D"
+    ],
+    [
+     "Fulham",
+     "1-1",
+     "D"
+    ],
+    [
+     "Leeds",
+     "1-1",
+     "D"
+    ],
+    [
+     "Chelsea",
+     "0-2",
+     "L"
+    ],
+    [
+     "Liverpool",
+     "0-4",
+     "L"
+    ],
+    [
+     "Newcastle",
+     "1-2",
+     "L"
+    ],
+    [
+     "Palace",
+     "1-2",
+     "L"
+    ],
+    [
+     "Arsenal",
+     "2-3",
+     "L"
+    ]
+   ],
+   "n": "0",
+   "label": "away wins, and no away\nclean sheets either",
+   "source": "Data: ESPN, league games to 30 December. Man United’s score first.",
+   "lines": [
+    {
+     "say": "The away record is where it really shows. Nine games, three draws, six defeats, and the last five in a row all lost.",
+     "ko": "이 문제가 가장 잘 드러나는 곳이 원정입니다. 9경기에서 3무 6패이고, 최근 원정 5경기는 모두 졌습니다."
+    },
+    {
+     "say": "They're the only team in the league without an away win. They haven't kept a clean sheet away from home either.",
+     "ko": "리그에서 원정 승리가 없는 유일한 팀입니다. 원정에서 무실점으로 끝낸 경기도 없습니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 0,
+   "title": "The first goal could settle it",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "10/10",
+     "l": "won after scoring first",
+     "s": "Brighton, home and away"
+    },
+    {
+     "n": "7/9",
+     "l": "away games conceding first",
+     "s": "Man United",
+     "side": "away"
+    }
+   ],
+   "lines": [
+    {
+     "say": "So watch the first goal. Brighton have scored first ten times this season, and won all ten.",
+     "ko": "그래서 첫 골을 잘 보세요. 브라이턴은 올 시즌 먼저 넣은 10경기를 모두 이겼습니다."
+    },
+    {
+     "say": "United have conceded first in seven of their nine away games.",
+     "ko": "유나이티드는 원정 9경기 중 7경기에서 먼저 실점했습니다."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "m": 0,
+   "title": "Who’s in and who’s out",
+   "source": "Team news: Yahoo Sports, TNT Sports, manutd.com. Correct on 31 December.",
+   "cols": [
+    {
+     "side": "home",
+     "list": [
+      [
+       "Olivier Boscagli",
+       "Available again after a minor injury"
+      ],
+      [
+       "Lewis Dunk",
+       "Out, hoping for mid-January"
+      ],
+      [
+       "Kaoru Mitoma",
+       "Not ready yet"
+      ]
+     ]
+    },
+    {
+     "side": "away",
+     "at": 1,
+     "list": [
+      [
+       "Mount, Baleba",
+       "Out"
+      ],
+      [
+       "Matheus Cunha",
+       "No clear return date"
+      ],
+      [
+       "Lisandro Martínez",
+       "Back in training"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "Brighton get Olivier Boscagli back in defence. Lewis Dunk is still out, and it's too early for Kaoru Mitoma.",
+     "ko": "브라이턴은 수비수 올리비에 보스칼리가 돌아옵니다. 루이스 덩크는 아직 결장이고, 미토마 가오루도 복귀하기엔 이릅니다."
+    },
+    {
+     "say": "United are without Mason Mount and Carlos Baleba, who used to play for Brighton. Matheus Cunha is unclear. Lisandro Martínez is back in training, so he's one to look for.",
+     "ko": "유나이티드는 메이슨 마운트와, 브라이턴에서 뛰었던 카를로스 발레바가 빠집니다. 마테우스 쿠냐는 불분명합니다. 리산드로 마르티네스는 훈련에 복귀했으니 명단에 있는지 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 0,
+   "title": "Brighton v Man United: our call",
+   "chances": [
+    69,
+    18,
+    13
+   ],
+   "score": "2-0",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away, then eased towards the league average. Team news not included.",
+   "lines": [
+    {
+     "say": "On the season's records, Brighton win this about seven times in ten.",
+     "ko": "시즌 기록으로 보면 열 번 중 일곱 번쯤 브라이턴이 이깁니다."
+    },
+    {
+     "say": "We're going two nil Brighton. United have kept clean sheets in their last two, so they may be getting better, but both were at Old Trafford. And there is a warning for Brighton. They had twenty-five shots against Newcastle here in November, and lost one nil.",
+     "ko": "저희는 브라이턴의 2-0 승리로 봅니다. 유나이티드는 최근 두 경기를 무실점으로 막았으니 나아지는 중일 수 있지만, 둘 다 홈인 올드 트래퍼드였습니다. 브라이턴이 조심할 점도 있습니다. 11월 이곳에서 뉴캐슬을 상대로 슈팅 25개를 때리고도 1-0으로 졌습니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 1,
+   "homePos": "7th",
+   "awayPos": "9th",
+   "lines": [
+    {
+     "say": "Which brings us to Newcastle. They're ninth, three points behind Chelsea in seventh, and on Sunday they go to Stamford Bridge.",
+     "ko": "그 뉴캐슬 이야기로 넘어가겠습니다. 뉴캐슬은 9위로 7위 첼시에 3점 뒤져 있고, 일요일에 스탬퍼드 브리지로 갑니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 1,
+   "side": "away",
+   "title": "Newcastle are better on the road",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "5",
+     "l": "away wins",
+     "s": "From eight games"
+    },
+    {
+     "n": "4",
+     "l": "of those while outshot",
+     "s": "Including 25-6 at Brighton"
+    },
+    {
+     "n": "2",
+     "l": "home wins",
+     "s": "From ten games"
+    }
+   ],
+   "lines": [
+    {
+     "say": "They're a strange team. They've won five of their eight away games.",
+     "ko": "특이한 팀입니다. 원정 8경기 중 5경기를 이겼습니다."
+    },
+    {
+     "say": "In four of those five wins, the other side had more shots. Newcastle sit in, wait, and take the chances they get.",
+     "ko": "그 5승 중 4경기는 상대 슈팅이 더 많았습니다. 뉴캐슬은 내려서서 기다리다가, 오는 기회를 살립니다."
+    },
+    {
+     "say": "At home, where they have to do more of the attacking, they've won two out of ten.",
+     "ko": "직접 공격을 풀어야 하는 홈에서는 10경기 중 2경기만 이겼습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 1,
+   "title": "But they’ve lost Dan Burn",
+   "side": "away",
+   "rightSide": "grey",
+   "left": "Burn starts (11 games)",
+   "right": "He doesn’t (7 games)",
+   "source": "Data: ESPN, league games to 30 December. Suspension: Yahoo Sports, The False 9.",
+   "rows": [
+    {
+     "l": "Goals conceded per game",
+     "a": "1.0",
+     "b": "2.0",
+     "at": 0
+    },
+    {
+     "l": "Points per game",
+     "a": "1.6",
+     "b": "1.1",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Sitting in gets harder without Dan Burn. He was sent off in the last minutes against Forest on Wednesday, and he's banned. When he starts, Newcastle concede one a game. When he doesn't, it's two.",
+     "ko": "댄 번이 없으면 내려서서 버티기가 어려워집니다. 수요일 노팅엄 포레스트전 막판에 퇴장당해 출전 정지입니다. 번이 선발이면 경기당 1골을 내주고, 아니면 2골을 내줍니다."
+    },
+    {
+     "say": "The points drop as well. Those seven games were all early in the season, so it isn't only about him. But Sven Botman, who should come in, started every one of them.",
+     "ko": "승점도 떨어집니다. 그 7경기는 모두 시즌 초반이라 번 때문만은 아닙니다. 하지만 대신 나올 것으로 보이는 스벤 보트만이 그 7경기에 모두 선발이었습니다."
+    }
+   ]
+  },
+  {
+   "type": "dots",
+   "m": 1,
+   "title": "Chelsea with João Pedro",
+   "secondAt": 1,
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "side": "home",
+     "label": "Goals in the 7 games he started",
+     "n": 20
+    },
+    {
+     "side": "ink",
+     "label": "Goals in the other 11 games",
+     "n": 17
+    }
+   ],
+   "lines": [
+    {
+     "say": "Chelsea have a big name of their own to think about. João Pedro has started seven league games, and Chelsea have twenty goals in them.",
+     "ko": "첼시에도 신경 쓸 이름이 있습니다. 주앙 페드루는 리그 7경기에 선발로 나왔고, 그 경기에서 첼시는 20골을 넣었습니다."
+    },
+    {
+     "say": "In the other eleven, they've got seventeen. He's only just back after two months out. He scored three at Coventry, then came off the bench at Ipswich on Wednesday and scored again.",
+     "ko": "나머지 11경기에서는 17골입니다. 두 달을 쉬고 이제 막 돌아왔습니다. 코번트리전에서 세 골을 넣었고, 수요일 입스위치전에서는 교체로 나와 또 넣었습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 1,
+   "title": "Don’t miss the start",
+   "side": "home",
+   "rightSide": "away",
+   "left": "Chelsea",
+   "right": "Newcastle",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Goals in the first 15 minutes",
+     "a": 8,
+     "b": 8
+    }
+   ],
+   "lines": [
+    {
+     "say": "And don't be late for this one. These two have scored eight goals each in the first fifteen minutes. Nobody in the league has more.",
+     "ko": "그리고 이 경기는 처음부터 보세요. 두 팀 모두 첫 15분에 8골씩 넣었습니다. 리그에서 이보다 많은 팀은 없습니다."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "m": 1,
+   "title": "Who’s in and who’s out",
+   "source": "Team news: Yahoo Sports, Sports Illustrated, The Standard. Correct on 31 December.",
+   "cols": [
+    {
+     "side": "home",
+     "list": [
+      [
+       "James, Palestra, Emegha",
+       "Out"
+      ],
+      [
+       "Jorrel Hato",
+       "Unlikely to be ready"
+      ],
+      [
+       "João Pedro",
+       "Being managed carefully"
+      ]
+     ]
+    },
+    {
+     "side": "away",
+     "at": 1,
+     "list": [
+      [
+       "Dan Burn",
+       "Suspended"
+      ],
+      [
+       "Tino Livramento",
+       "Out, hamstring"
+      ],
+      [
+       "Sven Botman",
+       "Expected to start"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "Chelsea are short at right-back, with Reece James and Marco Palestra both out. João Pedro is being managed after a knee scare, so a start isn't certain.",
+     "ko": "첼시는 리스 제임스와 마르코 팔레스트라가 모두 빠져 오른쪽 수비가 부족합니다. 주앙 페드루는 무릎 걱정이 있어 관리 중이라 선발이 확실하지 않습니다."
+    },
+    {
+     "say": "That's the side Harvey Barnes attacks, and he has ten league goals. Newcastle are missing a right-back too, with Tino Livramento out.",
+     "ko": "그쪽은 리그 10골을 넣은 하비 반스가 공격하는 쪽입니다. 뉴캐슬도 티노 리브라멘토가 빠져 오른쪽 수비 한 명이 없습니다."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 1,
+   "title": "Chelsea v Newcastle: our call",
+   "chances": [
+    42,
+    23,
+    35
+   ],
+   "score": "2-1",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away, then eased towards the league average. Team news not included.",
+   "lines": [
+    {
+     "say": "The records make this the closest of the three. Chelsea forty-two, Newcastle thirty-five.",
+     "ko": "기록으로는 세 경기 중 가장 팽팽합니다. 첼시 42, 뉴캐슬 35입니다."
+    },
+    {
+     "say": "We'll say two one Chelsea, mostly because Burn is missing. But Chelsea have already lost at home to Tottenham, Leeds and Villa, and Newcastle have scored in every away game. If Newcastle get the first goal, this is the call that goes wrong.",
+     "ko": "저희는 첼시의 2-1 승리로 봅니다. 가장 큰 이유는 번의 결장입니다. 하지만 첼시는 이미 홈에서 토트넘, 리즈, 빌라에 졌고, 뉴캐슬은 모든 원정 경기에서 득점했습니다. 뉴캐슬이 먼저 넣으면 이 예상이 틀릴 겁니다."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "m": 2,
+   "homePos": "2nd",
+   "awayPos": "12th",
+   "lines": [
+    {
+     "say": "Last one, at the Etihad. Manchester City are second, six points behind Arsenal. Tottenham are twelfth.",
+     "ko": "마지막은 에티하드입니다. 맨체스터 시티는 2위로 아스널에 6점 뒤져 있습니다. 토트넘은 12위입니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 2,
+   "title": "City’s season in two parts",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "7/7",
+     "l": "wins to start the season",
+     "s": "Up to 17 October"
+    },
+    {
+     "n": "3/11",
+     "l": "wins since then",
+     "s": "Five draws, three defeats"
+    }
+   ],
+   "lines": [
+    {
+     "say": "City won their first seven games.",
+     "ko": "시티는 개막 후 7경기를 모두 이겼습니다."
+    },
+    {
+     "say": "Since then they've won three of eleven. They're still hard to beat, with one defeat at home all season, but they keep letting teams back in.",
+     "ko": "그 뒤로는 11경기에서 3승입니다. 여전히 이기기 어려운 팀이고 홈에서는 시즌 내내 한 번만 졌지만, 상대에게 자꾸 따라잡을 기회를 줍니다."
+    }
+   ]
+  },
+  {
+   "type": "squad",
+   "m": 2,
+   "title": "So much of it is Haaland",
+   "side": "home",
+   "cols": 17,
+   "total": 34,
+   "n": 16,
+   "label": "of City’s 34 league goals\ncame from Erling Haaland",
+   "source": "Data: ESPN, league games to 30 December.",
+   "lines": [
+    {
+     "say": "They also lean very heavily on one man. Erling Haaland has sixteen of their thirty-four league goals. Nobody else at City has more than five.",
+     "ko": "한 선수에게 많이 기대기도 합니다. 엘링 홀란이 리그 34골 중 16골을 넣었습니다. 시티에서 그다음으로 많이 넣은 선수는 5골입니다."
+    },
+    {
+     "say": "He's played eighteen and scored in thirteen. In the five where he didn't, City won once.",
+     "ko": "18경기에 나와 13경기에서 넣었습니다. 홀란이 넣지 못한 5경기에서 시티는 한 번 이겼습니다."
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "m": 2,
+   "title": "Spurs need James Maddison",
+   "side": "away",
+   "rightSide": "grey",
+   "left": "Maddison starts (8 games)",
+   "right": "He doesn’t (10 games)",
+   "source": "Data: ESPN, league games to 30 December.",
+   "rows": [
+    {
+     "l": "Goals per game",
+     "a": "1.5",
+     "b": "0.7",
+     "at": 0
+    },
+    {
+     "l": "Points per game",
+     "a": "2.0",
+     "b": "0.8",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Tottenham's version of that is James Maddison. When he starts, they score three goals every two games. When he doesn't, it's fewer than one a game.",
+     "ko": "토트넘에서 그런 선수는 제임스 매디슨입니다. 매디슨이 선발이면 두 경기에 세 골을 넣습니다. 아니면 경기당 한 골이 안 됩니다."
+    },
+    {
+     "say": "The points go from two a game to less than one. He was on the bench on Tuesday because his minutes are being managed. That could mean he's fresh for Sunday.",
+     "ko": "승점은 경기당 2점에서 1점 아래로 떨어집니다. 화요일에는 출전 시간 관리 때문에 벤치에서 시작했습니다. 일요일에는 체력을 아낀 상태로 나올 수도 있습니다."
+    }
+   ]
+  },
+  {
+   "type": "three",
+   "m": 2,
+   "side": "away",
+   "title": "Tottenham can defend",
+   "source": "Data: ESPN, league games to 30 December.",
+   "items": [
+    {
+     "n": "18",
+     "l": "goals conceded in 18 games",
+     "s": "City have conceded 22"
+    },
+    {
+     "n": "4/8",
+     "l": "away games without scoring",
+     "s": "Six away goals all season"
+    }
+   ],
+   "lines": [
+    {
+     "say": "Spurs do defend well. Eighteen conceded in eighteen games is better than City.",
+     "ko": "토트넘은 수비가 좋습니다. 18경기 18실점으로 시티보다 적습니다."
+    },
+    {
+     "say": "Scoring is the hard part. They've drawn a blank in half of their away games.",
+     "ko": "어려운 건 득점입니다. 원정 경기의 절반에서 한 골도 넣지 못했습니다."
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "m": 2,
+   "title": "Who’s in and who’s out",
+   "source": "Team news: Yahoo Sports, The Sports Bank, mancity.com. Correct on 31 December.",
+   "cols": [
+    {
+     "side": "home",
+     "list": [
+      [
+       "Mateo Kovačić",
+       "Doubtful"
+      ],
+      [
+       "Gianluigi Donnarumma",
+       "On the bench on Tuesday"
+      ]
+     ]
+    },
+    {
+     "side": "away",
+     "at": 1,
+     "list": [
+      [
+       "Sandro Tonali",
+       "Missed Tuesday, should be fit"
+      ],
+      [
+       "Mohammed Kudus",
+       "Knee, should be fit"
+      ],
+      [
+       "Martin Dúbravka",
+       "Out"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "say": "City look close to full strength. Mateo Kovačić is the only real doubt, and Donnarumma was on the bench at Everton on Tuesday.",
+     "ko": "시티는 거의 정상 전력으로 보입니다. 마테오 코바치치만 불투명하고, 돈나룸마는 화요일 에버턴전에서 벤치였습니다."
+    },
+    {
+     "say": "Tottenham had Sandro Tonali and Mohammed Kudus missing against Brighton. Roberto De Zerbi says both problems are minor, and he thinks they'll make it.",
+     "ko": "토트넘은 브라이턴전에 산드로 토날리와 모하메드 쿠두스가 빠졌습니다. 로베르토 데 제르비 감독은 둘 다 가벼운 문제이고 출전할 수 있을 것으로 본다고 했습니다."
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "m": 2,
+   "title": "Man City v Tottenham: our call",
+   "chances": [
+    47,
+    25,
+    28
+   ],
+   "score": "2-1",
+   "source": "Chances worked out from this season’s goals and shots on target, home and away, then eased towards the league average. Team news not included.",
+   "lines": [
+    {
+     "say": "The records have City winning just under half the time, and Tottenham a bit more than one in four.",
+     "ko": "기록으로는 시티가 절반에 조금 못 미치게 이기고, 토트넘은 네 번에 한 번을 조금 넘습니다."
+    },
+    {
+     "say": "We're going two one City. They've conceded in seven of their nine home games, so we'd give Spurs a goal. If Maddison starts and Haaland has a quiet day, this could easily finish level.",
+     "ko": "저희는 시티의 2-1 승리로 봅니다. 시티는 홈 9경기 중 7경기에서 실점했으니 토트넘도 한 골은 넣을 것 같습니다. 매디슨이 선발로 나오고 홀란이 조용하면 비길 가능성도 충분합니다."
+    }
+   ]
+  },
+  {
+   "type": "calls",
+   "title": "Our three calls",
+   "scores": [
+    "2-0",
+    "2-1",
+    "2-1"
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "source": "Our own predictions, made on 31 December before team sheets.",
+   "lines": [
+    {
+     "say": "So, all three home sides. Brighton two nil, Chelsea two one, and City two one. Brighton is the one we feel best about, and Chelsea the least.",
+     "ko": "정리하면 세 경기 모두 홈팀입니다. 브라이턴 2-0, 첼시 2-1, 시티 2-1. 가장 자신 있는 건 브라이턴, 가장 자신 없는 건 첼시입니다."
+    }
+   ]
+  },
+  {
+   "type": "checks",
+   "title": "Check these before kick-off",
+   "source": "Forecast: Met Office outlook, via Yahoo News UK.",
+   "items": [
+    [
+     "Brighton",
+     "Is Martínez back for Man United?"
+    ],
+    [
+     "Chelsea",
+     "Does João Pedro start?"
+    ],
+    [
+     "Man City",
+     "Is Maddison in the Tottenham side?"
+    ],
+    [
+     "Weather",
+     "Cold, with wintry showers possible further north"
+    ]
+   ],
+   "lines": [
+    {
+     "say": "When the line-ups come out, look for three names. Lisandro Martínez for United, João Pedro for Chelsea, and James Maddison for Tottenham.",
+     "ko": "선발 명단이 나오면 세 이름을 확인하세요. 유나이티드의 리산드로 마르티네스, 첼시의 주앙 페드루, 토트넘의 제임스 매디슨입니다."
+    },
+    {
+     "say": "What are your three scores? Tell us in the comments, and we'll see who gets closest.",
+     "ko": "여러분이 보는 세 경기 스코어는 어떤가요? 댓글로 알려 주세요. 누가 가장 가까운지 보겠습니다."
+    }
+   ]
+  }
+ ]
+}

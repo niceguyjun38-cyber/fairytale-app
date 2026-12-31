@@ -1,0 +1,156 @@
+{
+ "id": "social-2027-01-02-1",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Brighton & Hove Albion",
+  "short": "Brighton",
+  "espn": 331,
+  "color": "#0057B8"
+ },
+ "away": {
+  "name": "Manchester United",
+  "short": "Man United",
+  "espn": 360,
+  "color": "#DA291C"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 2",
+   "when": "Saturday 12:30 GMT, Amex Stadium",
+   "title": "Man United shoot more than anyone. They’re fifteenth.",
+   "lines": [
+    {
+     "say": "Manchester United have had more shots than anyone in the league. So why are they fifteenth?",
+     "ko": "맨체스터 유나이티드는 리그에서 슈팅이 가장 많습니다. 그런데 왜 15위일까요?"
+    }
+   ],
+   "ko": "맨유는 누구보다 많이 슈팅합니다. 그런데 15위입니다."
+  },
+  {
+   "type": "bars",
+   "title": "331 shots,\nonly 25 goals",
+   "text": "United need 13 shots for every goal. The teams playing them need six.",
+   "lines": [
+    {
+     "say": "Three hundred and thirty-one shots, twenty-five goals. Their opponents have had far fewer, and scored thirty-five.",
+     "ko": "슈팅 331개에 25골. 상대 팀들은 훨씬 적게 때리고 35골을 넣었습니다."
+    }
+   ],
+   "ko": "슈팅 331개, 겨우 25골. 유나이티드는 한 골에 슈팅 13개가 필요하고, 상대 팀은 6개면 됩니다.",
+   "left": "Man United",
+   "right": "Opponents",
+   "rows": [
+    {
+     "l": "Shots",
+     "a": 331,
+     "b": 218,
+     "sa": "away",
+     "sb": "ink"
+    },
+    {
+     "l": "Goals",
+     "a": 25,
+     "b": 35,
+     "sa": "away",
+     "sb": "ink"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "title": "No away win\nall season",
+   "text": "Nine games, three draws, six defeats. They’re the only team in the league still waiting.",
+   "lines": [
+    {
+     "say": "And they still haven't won away from home. Nine tries, three draws, six defeats.",
+     "ko": "게다가 아직 원정 승리가 없습니다. 9번 나가서 3무 6패입니다."
+    }
+   ],
+   "ko": "시즌 내내 원정 승리 없음. 9경기 3무 6패. 리그에서 유일합니다.",
+   "side": "away",
+   "items": [
+    {
+     "n": "0/9",
+     "l": "away wins"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Now they go to\nBrighton",
+   "text": "That’s Brighton’s home record after eight games. No side gives up fewer shots at home.",
+   "lines": [
+    {
+     "say": "Now they go to Brighton, who've scored twenty-one at home and let in three.",
+     "ko": "이번엔 브라이턴 원정입니다. 브라이턴은 홈에서 21골을 넣고 3골만 내줬습니다."
+    }
+   ],
+   "ko": "이번엔 브라이턴 원정. 홈 8경기 기록입니다. 홈에서 슈팅을 가장 적게 내주는 팀입니다.",
+   "left": "Brighton at home",
+   "right": "Opponents",
+   "rows": [
+    {
+     "l": "Goals",
+     "a": 21,
+     "b": 3,
+     "sa": "home",
+     "sb": "ink"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "title": "Watch the\nfirst goal",
+   "text": "Brighton have won every time they’ve scored first. United have conceded first in seven of nine away games.",
+   "lines": [
+    {
+     "say": "Watch the first goal. Brighton have scored first ten times, and won all ten.",
+     "ko": "첫 골을 보세요. 브라이턴은 먼저 넣은 10경기를 모두 이겼습니다."
+    }
+   ],
+   "ko": "첫 골을 보세요. 브라이턴은 먼저 넣으면 전부 이겼습니다. 유나이티드는 원정 9경기 중 7경기에서 먼저 실점했습니다.",
+   "side": "home",
+   "items": [
+    {
+     "n": "10/10",
+     "l": "won after scoring first"
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nBrighton by two",
+   "text": "United have won their last two without conceding, but both were at Old Trafford.",
+   "lines": [
+    {
+     "say": "We're going Brighton, two nil. United have won their last two, but both of those were at home.",
+     "ko": "저희 예상은 브라이턴의 2-0 승리입니다. 유나이티드가 최근 2연승이지만 둘 다 홈이었습니다."
+    }
+   ],
+   "ko": "저희 예상: 브라이턴 두 골 차. 유나이티드는 최근 두 경기를 무실점으로 이겼지만 둘 다 올드 트래퍼드였습니다.",
+   "score": "2-0",
+   "chances": [
+    69,
+    18,
+    13
+   ],
+   "source": "From season records, before team news"
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}

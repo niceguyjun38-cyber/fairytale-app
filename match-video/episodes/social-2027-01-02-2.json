@@ -1,0 +1,158 @@
+{
+ "id": "social-2027-01-02-2",
+ "lang": "en",
+ "voice": "M1",
+ "speed": 1.05,
+ "source": "Data: ESPN, to 30 Dec",
+ "home": {
+  "name": "Chelsea",
+  "short": "Chelsea",
+  "espn": 363,
+  "color": "#034694"
+ },
+ "away": {
+  "name": "Newcastle United",
+  "short": "Newcastle",
+  "espn": 361,
+  "color": "#241F20"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "date": "January 3",
+   "when": "Sunday 14:00 GMT, Stamford Bridge",
+   "title": "Newcastle get outshot away, and win anyway.",
+   "lines": [
+    {
+     "say": "Newcastle keep winning away from home while the other team has all the shots. Can they do it at Chelsea?",
+     "ko": "뉴캐슬은 상대가 슈팅을 더 많이 하는데도 원정에서 계속 이깁니다. 첼시에서도 될까요?"
+    }
+   ],
+   "ko": "뉴캐슬은 슈팅에서 밀리고도 원정에서 이깁니다."
+  },
+  {
+   "type": "big",
+   "title": "Five away wins,\noutshot in four",
+   "text": "At Brighton it was 25 shots to 6, and Newcastle won 1-0. At home they’ve won two of ten.",
+   "lines": [
+    {
+     "say": "Five away wins from eight. In four of those, they were outshot.",
+     "ko": "원정 8경기에서 5승. 그중 4경기는 슈팅에서 밀렸습니다."
+    }
+   ],
+   "ko": "원정 5승, 그중 4경기는 슈팅 열세. 브라이턴전은 슈팅 25 대 6이었는데 1-0으로 이겼습니다. 홈에서는 10경기 2승입니다.",
+   "side": "away",
+   "items": [
+    {
+     "n": "5",
+     "l": "away wins"
+    },
+    {
+     "n": "4",
+     "l": "while outshot"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "But Dan Burn\nis banned",
+   "text": "He was sent off against Forest on Wednesday. Sven Botman should come in.",
+   "lines": [
+    {
+     "say": "But Dan Burn is banned. Newcastle concede one a game when he starts, and two when he doesn't.",
+     "ko": "하지만 댄 번이 출전 정지입니다. 번이 선발이면 경기당 1골, 아니면 2골을 내줍니다."
+    }
+   ],
+   "ko": "하지만 댄 번은 출전 정지. 수요일 포레스트전에서 퇴장당했습니다. 스벤 보트만이 나올 것으로 보입니다.",
+   "left": "Burn starts",
+   "right": "He doesn’t",
+   "rows": [
+    {
+     "l": "Conceded per game",
+     "a": "1.0",
+     "b": "2.0",
+     "sa": "away",
+     "sb": "grey"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "And João Pedro\nis back",
+   "text": "He missed two months. Since coming back he has three at Coventry and one off the bench at Ipswich.",
+   "lines": [
+    {
+     "say": "And Chelsea have João Pedro back. Twenty goals in the seven games he's started, seventeen in the other eleven.",
+     "ko": "첼시는 주앙 페드루가 돌아왔습니다. 그가 선발인 7경기에서 20골, 나머지 11경기에서 17골입니다."
+    }
+   ],
+   "ko": "주앙 페드루가 돌아왔습니다. 두 달을 쉬었고, 복귀 후 코번트리전 3골, 입스위치전 교체로 1골입니다.",
+   "left": "7 he started",
+   "right": "Other 11",
+   "rows": [
+    {
+     "l": "Chelsea goals",
+     "a": 20,
+     "b": 17,
+     "sa": "home",
+     "sb": "ink"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "title": "Be there for\nthe start",
+   "text": "Goals in the first 15 minutes this season. No team in the league has more than these two.",
+   "lines": [
+    {
+     "say": "Don't miss the start. They've scored eight goals each in the first fifteen minutes.",
+     "ko": "시작을 놓치지 마세요. 두 팀 모두 첫 15분에 8골씩 넣었습니다."
+    }
+   ],
+   "ko": "시작부터 보세요. 올 시즌 첫 15분 득점입니다. 리그에서 이 두 팀보다 많은 팀은 없습니다.",
+   "side": "home",
+   "items": [
+    {
+     "n": "8",
+     "l": "Chelsea"
+    },
+    {
+     "n": "8",
+     "l": "Newcastle",
+     "side": "away"
+    }
+   ]
+  },
+  {
+   "type": "call",
+   "title": "Our call:\nChelsea, just",
+   "text": "The closest of our three games. Newcastle have scored in every away game this season.",
+   "lines": [
+    {
+     "say": "We're going Chelsea, two one. But if Newcastle score first, we could be wrong.",
+     "ko": "저희 예상은 첼시의 2-1 승리입니다. 다만 뉴캐슬이 먼저 넣으면 틀릴 수 있습니다."
+    }
+   ],
+   "ko": "저희 예상: 첼시의 근소한 승리. 세 경기 중 가장 팽팽합니다. 뉴캐슬은 올 시즌 모든 원정에서 득점했습니다.",
+   "score": "2-1",
+   "chances": [
+    42,
+    23,
+    35
+   ],
+   "source": "From season records, before team news"
+  },
+  {
+   "type": "end",
+   "title": "What’s your score?",
+   "text": "The full breakdown of all three games is on our YouTube channel.",
+   "lines": [
+    {
+     "say": "What's your score? The full breakdown of all three games is on our YouTube channel.",
+     "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 유튜브 채널에 있습니다."
+    }
+   ],
+   "ko": "여러분의 예상 스코어는? 세 경기 전체 분석은 저희 유튜브 채널에 있습니다."
+  }
+ ]
+}
