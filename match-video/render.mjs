@@ -5,6 +5,9 @@ import { createRequire } from 'node:module';
 import { html } from './template.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ep = JSON.parse(fs.readFileSync(process.argv[2])), out = path.join(import.meta.dirname, 'out', ep.id);
+const 금지 = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'banned.json'))).map((w) => new RegExp(w, 'i'));
+const 걸림 = []; (function 훑기(v) { if (typeof v === 'string') { const m = 금지.map((r) => v.match(r)?.[0]).filter(Boolean); if (m.length) 걸림.push(`[${m}] ${v.replace(/\n/g, ' ')}`); } else if (v && typeof v === 'object') Object.values(v).forEach(훑기); })(ep);
+if (걸림.length) { console.error('금지어가 있어 만들지 않습니다\n' + 걸림.join('\n')); process.exit(1); }
 fs.mkdirSync(out, { recursive: true });
 for (const f of fs.readdirSync(out)) if (f.endsWith('.png')) fs.unlinkSync(path.join(out, f));
 const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
