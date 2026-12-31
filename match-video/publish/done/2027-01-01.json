@@ -1,0 +1,91 @@
+{
+ "full.youtube": {
+  "state": "done",
+  "at": "2026-12-31 12:39",
+  "url": "https://youtu.be/qFc_l86SzZA",
+  "warn": [
+   "섬네일 실패: 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+   "재생목록 실패: 409 Requested entity already exists"
+  ]
+ },
+ "full.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:39",
+  "url": "https://www.facebook.com/1412787024201162"
+ },
+ "millwall-short.youtube": {
+  "state": "done",
+  "at": "2026-12-31 12:39",
+  "url": "https://youtu.be/ggaAROTZex0"
+ },
+ "millwall-short.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:40",
+  "url": "https://www.instagram.com/reel/DhmSCs7N7Yz/"
+ },
+ "millwall-short.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:40",
+  "url": "https://www.facebook.com/2722193494901997"
+ },
+ "millwall-cards.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:41",
+  "url": "https://www.instagram.com/p/DhmSNCyPdeE/"
+ },
+ "millwall-cards.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:41",
+  "url": "https://www.facebook.com/1079805075223539_122162906529355178"
+ },
+ "wrexham-short.youtube": {
+  "state": "done",
+  "at": "2026-12-31 12:41",
+  "url": "https://youtu.be/uY0gkZQwvVg"
+ },
+ "wrexham-short.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:41",
+  "url": "https://www.instagram.com/reel/DhmSQawNMu5/"
+ },
+ "wrexham-short.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:42",
+  "url": "https://www.facebook.com/2715254348941074"
+ },
+ "wrexham-cards.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:42",
+  "url": "https://www.instagram.com/p/DhmSacmviXi/"
+ },
+ "wrexham-cards.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:43",
+  "url": "https://www.facebook.com/1079805075223539_122162907663355178"
+ },
+ "leeds-short.youtube": {
+  "state": "done",
+  "at": "2026-12-31 12:43",
+  "url": "https://youtu.be/GqqpoJz8HNk"
+ },
+ "leeds-short.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:43",
+  "url": "https://www.instagram.com/reel/DhmSdf5NNbk/"
+ },
+ "leeds-short.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:44",
+  "url": "https://www.facebook.com/1213579134960431"
+ },
+ "leeds-cards.instagram": {
+  "state": "done",
+  "at": "2026-12-31 12:44",
+  "url": "https://www.instagram.com/p/DhmSoxVvdQb/"
+ },
+ "leeds-cards.facebook": {
+  "state": "done",
+  "at": "2026-12-31 12:45",
+  "url": "https://www.facebook.com/1079805075223539_122162908731355178"
+ }
+}
