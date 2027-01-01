@@ -1,2 +1,2 @@
-2027-01-01 19:11 KST
-❌ 브라이턴 v 맨유 짧은 영상 → 인스타그램: 올리지 못했습니다 (400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
+2027-01-01 19:13 KST
+✅ 브라이턴 v 맨유 짧은 영상 → 인스타그램: https://www.instagram.com/reel/Dhpj4DVoo7c/
