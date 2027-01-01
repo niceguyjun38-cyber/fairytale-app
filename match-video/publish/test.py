@@ -134,6 +134,12 @@ class Test(unittest.TestCase):
         self.assertFalse([n for n in c if "videos" in n or "PUT" in n or "media_publish" in n]); self.assertNotIn("warn", json.loads((self.d / "done/t.json").read_text())["full.youtube"])
         self.s["calls"].clear(); r = self.go(mode="thumb", approve="deadbeef"); self.assertEqual(r.returncode, 1); self.assertEqual(self.s["calls"], [])
 
+    def test_reel_refused_while_uploading(self):
+        self.s["fail"]["ig-api-upload"] = (1, 400, "ProcessingFailedError"); r = self.go(only=["short"], channels=["instagram"]); self.assertEqual(r.returncode, 0, r.stdout)
+        q = [q for _, q, *_ in self.s["calls"] if q.get("media_type") == "REELS"]; self.assertEqual([x.get("video_url") for x in q], [None, "https://example.test/m/t/a.mp4"]); self.assertEqual({(x["caption"], x["is_ai_generated"]) for x in q}, {("I", "true")})
+        self.assertEqual(self.count()["POST /media_publish"], 1)
+        self.setUp(); self.s["fail"]["ig-api-upload"] = (1, 400, "other"); r = self.go(only=["short"], channels=["instagram"]); self.assertEqual(r.returncode, 1); self.assertEqual(self.count()["POST /media_publish"], 0)
+
     def test_wrong_channel(self):
         self.s["title"] = "Other"; r = self.go(only=["short"]); self.assertIn("'Other' 에 연결돼", r.stdout); self.assertEqual(self.count()["PUT /youtube-session"], 0)
         self.s["calls"].clear(); self.s["user"] = "other.studio"; r = self.go(only=["cards"], channels=["instagram"]); self.assertIn("'@other.studio' 에 연결돼", r.stdout); self.assertEqual(self.count()["POST /media_publish"], 0)

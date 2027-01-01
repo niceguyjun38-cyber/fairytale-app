@@ -239,8 +239,12 @@ class Instagram:
     def post(self, p, m, log, key, url=None, **_):
         make = lambda **q: tries(lambda: self.m.send(f"{self.id}/media", **q))["id"]
         if p["kind"] == "reel":
-            cid = make(media_type="REELS", upload_type="resumable", caption=p["text"], is_ai_generated="true", thumb_offset=p.get("cover_ms", 0))
-            self.m.upload(f"{RUPLOAD}/ig-api-upload/{V}/{cid}", m / p["video"])
+            reel = dict(media_type="REELS", caption=p["text"], is_ai_generated="true", thumb_offset=p.get("cover_ms", 0))
+            cid = make(upload_type="resumable", **reel)
+            try: self.m.upload(f"{RUPLOAD}/ig-api-upload/{V}/{cid}", m / p["video"])
+            except Fail as e:  # 긴 영상은 보내는 도중 처리 시간이 넘어 거절되기도 한다. 아직 게시 전이라 공개 주소로 새로 만들어도 겹치지 않는다
+                if "ProcessingFailedError" not in str(e) or not url: raise
+                cid = make(video_url=url(p["video"]), **reel)
         else:
             kids = [make(image_url=url(f), is_carousel_item="true") for f in p["images"]]
             for k in kids: self.ready(k)
