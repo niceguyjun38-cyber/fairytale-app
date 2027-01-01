@@ -4,7 +4,6 @@
   "at": "2026-12-31 12:39",
   "url": "https://youtu.be/qFc_l86SzZA",
   "warn": [
-   "섬네일 실패: 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
    "재생목록 실패: 409 Requested entity already exists"
   ]
  },
