@@ -1,3 +1,10 @@
-2027-01-01 16:56 KST
-✅ 전체 영상 → 유튜브: https://youtu.be/jv8yJjx8k8k
-✅ 전체 영상 → 페이스북: https://www.facebook.com/1509054321413021
+2027-01-01 19:09 KST
+✅ 브라이턴 v 맨유 짧은 영상 → 유튜브: https://youtu.be/kF9fRXga-ZA
+❌ 브라이턴 v 맨유 짧은 영상 → 인스타그램: 올리지 못했습니다 (400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
+✅ 브라이턴 v 맨유 짧은 영상 → 페이스북: https://www.facebook.com/1752751049742496
+✅ 첼시 v 뉴캐슬 짧은 영상 → 유튜브: https://youtu.be/Qs1puFLNAqA
+✅ 첼시 v 뉴캐슬 짧은 영상 → 인스타그램: https://www.instagram.com/reel/DhpjOuaCwiP/
+✅ 첼시 v 뉴캐슬 짧은 영상 → 페이스북: https://www.facebook.com/1656549546450266
+✅ 맨시티 v 토트넘 짧은 영상 → 유튜브: https://youtu.be/kGlBvy24Lzo
+✅ 맨시티 v 토트넘 짧은 영상 → 인스타그램: https://www.instagram.com/reel/DhpjYIPi8rA/
+✅ 맨시티 v 토트넘 짧은 영상 → 페이스북: https://www.facebook.com/1040694628533176
