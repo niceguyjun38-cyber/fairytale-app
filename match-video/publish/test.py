@@ -127,6 +127,13 @@ class Test(unittest.TestCase):
     def test_thumbnail_failure_is_a_warning(self):
         self.s["fail"]["thumbnails"] = (9, 403, "verify phone"); r = self.go(only=["full"]); self.assertEqual(r.returncode, 0); self.assertIn("섬네일 실패", r.stdout)
 
+    def test_thumbnail_again(self):
+        r = self.go(mode="thumb"); self.assertEqual(r.returncode, 1); self.assertIn("아직 유튜브에", r.stdout)
+        self.s["fail"]["thumbnails"] = (9, 403, "verify phone"); self.go(only=["full"]); self.s["fail"].clear(); self.s["calls"].clear()
+        r = self.go(mode="thumb"); self.assertEqual(r.returncode, 0, r.stdout); c = self.count(); self.assertEqual(c["POST /upload/youtube/v3/thumbnails/set"], 1)
+        self.assertFalse([n for n in c if "videos" in n or "PUT" in n or "media_publish" in n]); self.assertNotIn("warn", json.loads((self.d / "done/t.json").read_text())["full.youtube"])
+        self.s["calls"].clear(); r = self.go(mode="thumb", approve="deadbeef"); self.assertEqual(r.returncode, 1); self.assertEqual(self.s["calls"], [])
+
     def test_wrong_channel(self):
         self.s["title"] = "Other"; r = self.go(only=["short"]); self.assertIn("'Other' 에 연결돼", r.stdout); self.assertEqual(self.count()["PUT /youtube-session"], 0)
         self.s["calls"].clear(); self.s["user"] = "other.studio"; r = self.go(only=["cards"], channels=["instagram"]); self.assertIn("'@other.studio' 에 연결돼", r.stdout); self.assertEqual(self.count()["POST /media_publish"], 0)

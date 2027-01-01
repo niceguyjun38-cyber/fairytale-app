@@ -13,6 +13,7 @@
    - 점검만: `{"mode": "check", "note": "아무 글자나 바꾸면 다시 실행된다"}`
    - 올리기: `{"mode": "post", "job": "2027-01-01", "approve": "확인 번호"}`
    - 일부만: `"only": ["millwall-short"]`, `"channels": ["instagram"]`을 더한다.
+   - 이미 올린 전체 영상의 섬네일만 다시: `{"mode": "thumb", "job": "2027-01-01", "approve": "확인 번호"}`
 5. 결과는 서버가 `report.txt`와 `done/<이름>.json`에 커밋한다. `git pull`로 확인한다.
 
 ## 안전장치

@@ -324,7 +324,7 @@ def go():
     order = json.loads((WORK / "go.json").read_text()); report = []
     def out(line): say(line); report.append(line)
     ok = False
-    try: ok = check(out) if order["mode"] == "check" else run(order, out)
+    try: ok = {"check": lambda: check(out), "thumb": lambda: rethumb(order, out), "post": lambda: run(order, out)}[order["mode"]]()
     finally: (WORK / "report.txt").write_text(datetime.now(KST).strftime("%Y-%m-%d %H:%M KST") + "\n" + "\n".join(report) + "\n")
     sys.exit(0 if ok else 1)
 
@@ -333,6 +333,20 @@ def check(out):
     good, why = connect(set(NAMES))
     for ch, n in NAMES.items(): out(f"✅ {n}: {good[ch].label}" if ch in good else f"❌ {n}: {why[ch]}")
     return not why
+
+
+def rethumb(order, out):
+    """이미 올린 유튜브 영상에 승인받은 섬네일만 다시 넣는다. 영상은 올리지 않는다."""
+    job = load(order["job"]); log = Log(job["id"]); p = job["posts"][0]; key = f"{p['key']}.youtube"; old = log.d.get(key, {})
+    if order.get("approve") != stamp(job): out("❌ 섬네일을 바꾸지 않았습니다. 확인받은 내용과 지금 내용이 다릅니다"); return False
+    if old.get("state") != "done": out("❌ 아직 유튜브에 올라가지 않은 영상입니다"); return False
+    good, why = connect({"youtube"})
+    if why: out(f"❌ 유튜브: {why['youtube']}"); return False
+    try: good["youtube"].thumb(p["youtube"], media(job), old["url"].rsplit("/", 1)[1])
+    except (Fail, Unsure) as e: out(f"❌ {p['name']} 섬네일 실패: {e}"); return False
+    old["warn"] = [w for w in old.get("warn", []) if not w.startswith("섬네일")]
+    if not old["warn"]: del old["warn"]
+    log.path.write_text(json.dumps(log.d, ensure_ascii=False, indent=1) + "\n"); out(f"✅ {p['name']} 섬네일을 넣었습니다: {old['url']}"); return True
 
 
 def run(order, out):
